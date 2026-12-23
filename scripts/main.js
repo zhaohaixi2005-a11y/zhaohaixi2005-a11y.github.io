@@ -533,7 +533,7 @@
           anchorOffset = Math.max(anchorOffset, parseFloat(window.getComputedStyle(item.section).scrollMarginTop) || 0);
         });
       }
-      readingTop = Math.min(Math.max(Math.ceil(headerBottom) + 16, anchorOffset + 2), Math.max(height - 2, 0));
+      readingTop = Math.min(Math.max(Math.ceil(headerBottom) + 16, Math.min(height * 0.25, 240), anchorOffset + 2), Math.max(height - 2, 0));
       // A thin band keeps long sections current without work on every scroll event.
       var bottomInset = Math.max(height - readingTop - 2, 0);
       sectionObserver = new IntersectionObserver(syncCurrentSection, {

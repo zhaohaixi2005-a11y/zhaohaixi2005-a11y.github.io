@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64" fill="none">
-<defs><path id="a" d="M-14.9 -4.8C-13.2 -25 0 -33 9 -23 Q15 -17 8 -4 L0 8" stroke-width="6.3" stroke-linecap="round"/></defs>
-<use href="#a" stroke="#5369aa"/><use href="#a" stroke="#e6ad61" transform="rotate(120)"/><use href="#a" stroke="#cb7894" transform="rotate(240)"/>
-<path d="M-14.9 -4.8Q-14 -15 -9 -20" stroke="#5369aa" stroke-width="6.3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -37 72 65" fill="none" stroke-linecap="round" stroke-width="7.2">
+  <title>Haixi Zhao</title>
+  <defs><path id="strand" d="M-12.843 -16.424 C-12.178 -20.047 -10.743 -23.207 -8.798 -25.534 C-6.388 -28.418 -3.2 -30 0 -30 C3.2 -30 6.388 -28.418 8.798 -25.534 C11.961 -21.75 13.701 -15.719 13.175 -9.198 C12.699 -3.296 10.379 2.94 6.682 8.055"/></defs>
+  <use href="#strand" stroke="#566DAA"/>
+  <use href="#strand" stroke="#E7AD5F" transform="rotate(120)"/>
+  <use href="#strand" stroke="#CC7895" transform="rotate(240)"/>
 </svg>
