@@ -1,126 +1,71 @@
 <!doctype html>
 <html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CULSC NOX Project | Haixi Zhao</title>
     <script>(function(){var theme="light";try{var saved=localStorage.getItem("haixi-theme");if(saved==="dark")theme="dark";}catch(e){}document.documentElement.dataset.theme=theme;})();</script>
-    <link rel="stylesheet" href="../styles/project.css?v=mosaic1" />
+    <link rel="stylesheet" href="../styles/study.css?v=2">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   </head>
-  <body>
-    <main class="project-shell">
-      <header class="topbar">
+<body><main class="sheet" data-project="culsc-nox-team">
+<header class="topbar">
         <a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="36" height="36">Haixi Zhao</a>
-        <div class="header-controls"><a class="backlink" href="../index.html#research">Back to Research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg data-theme-icon="night" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button></div>
+        <div class="header-controls"><a class="backlink" href="../index.html#competitions">Beyond the lab</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><svg data-theme-icon="night" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"></path></svg></button></div>
       </header>
-
-      <section class="project-header">
-        <div class="project-header-grid">
-          <div>
-            <p class="kicker">Competition Project 02</p>
-            <h1 class="project-title">CULSC: Directed Evolution of NADH Oxidase (NOX)</h1>
-            <p class="project-meta">10th China Undergraduate Life Sciences Competition · Apr 2024 - Jun 2025 · Team Leader</p>
-            <div class="tags">
+<section class="opening" id="question">
+ <div><p class="label">10th China Undergraduate Life Sciences Competition &nbsp; / &nbsp; Apr 2024 – Jun 2025</p><h1>Directed evolution <em>of NOX</em></h1>
+ <p class="ask">How could our team keep directed evolution experiments reproducible under a tight competition deadline?</p></div>
+ <div class="homebase"><a class="institution" href="https://english.hust.edu.cn/" title="Huazhong University of Science and Technology" aria-label="Huazhong University of Science and Technology" rel="noopener" target="_blank"><img class="brand-light" src="../assets/institutions/hust-lockup.png" alt=""><img class="brand-dark" src="../assets/institutions/hust-white.png" alt=""></a><span class="adviser">Team leader</span><span class="prize">Second Prize</span></div>
+</section>
+<section class="feature" aria-label="NADH oxidase model">
+ <div class="plate model" data-angle>
+   <div class="hero-visual">
+    <img class="protein-preview fixed" src="../assets/nox-ribbon.webp" alt="Predicted NADH oxidase dimer with gold cofactors">
+    <div class="protein-stage" id="protein-stage" data-pdb-source="../assets/pdb/dimer0057_nadh_fad.cif"></div>
+    <div class="sr" id="protein-fallback" role="status"></div>
+   </div>
+   <div class="views protein-mode-toggle" role="group" aria-label="Protein display mode">
+    <button type="button" class="protein-mode-button" data-protein-mode="cartoon" aria-pressed="true">Cartoon</button>
+    <button type="button" class="protein-mode-button" data-protein-mode="surface" aria-pressed="false">Surface</button>
+   </div>
+   <div class="views" role="group" aria-label="Structure views"><button type="button" data-view="nox-ribbon.webp" aria-pressed="true">Front</button><button type="button" data-view="nox-side.webp" aria-pressed="false">Side</button><button type="button" data-view="nox-top.webp" aria-pressed="false">Top</button></div>
+ </div>
+ <div class="story"><p class="label">Related structure</p><h2>The enzyme <em>behind the project</em></h2><p>This predicted dimer comes from my related work on NADH oxidase. The competition focused on the reproducibility of our experiments.</p><div class="key"><span>Chain A</span><span class="rose">Chain B</span><span class="gold">NAD &amp; FAD</span></div>
+ <p class="hint" data-model-tip>Choose a view to inspect the dimer.</p></div>
+ </section><p class="credit">Prediction shown in colored molecular representations, subject to the <a href="https://alphafoldserver.com/output-terms" class="" target="_blank" rel="noopener noreferrer">AlphaFold Server output terms</a>.</p>
+<div class="summary">
+ <div id="contributions"><h2>My role</h2><p>I led the NOX team, coordinated experiments and data analysis, and organized our presentation around the evidence.</p></div>
+ <div id="progress"><h2>Outcome</h2><p>We completed the project on time and received Second Prize in the 10th China Undergraduate Life Sciences Competition.</p></div>
+</div>
+<details class="notes" id="approach"><summary>Methods and project notes</summary><div class="notebody" id="tools"><div class="tags">
               <span class="tag">Second Prize</span>
               <span class="tag">Project Leadership</span>
               <span class="tag">Workflow Integration</span>
               <span class="tag">Reproducibility</span>
-            </div>
-          </div>
-          <aside class="project-academic-card">
-            <h2>Project Context</h2>
-            <div class="academic-stack">
-              <div class="academic-item project-institution">
-                <span class="academic-label">Institution</span>
-                <a class="institution-link" href="https://english.hust.edu.cn/" target="_blank" rel="noreferrer" aria-label="Huazhong University of Science and Technology official website">
-                  <svg class="hust-day-lockup brand-light" viewBox="0 0 280 72" width="280" height="72" aria-hidden="true" focusable="false"><svg x="0" y="4" width="84" height="64" viewBox="0 0 712 539" preserveAspectRatio="xMinYMid meet" overflow="hidden"><image href="../assets/institutions/hust-lockup.png" width="1707" height="539"></image></svg><svg x="96" y="4" width="184" height="64" viewBox="735 164 975 244" preserveAspectRatio="xMinYMid meet" overflow="hidden"><image href="../assets/institutions/hust-lockup.png" width="1707" height="539"></image></svg></svg><img class="institution-mark brand-dark" src="../assets/institutions/hust-white.png" alt="" width="400" height="94" />
-                  <strong class="institution-name">HUST</strong>
-                  <span class="external-arrow" aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <nav class="project-toc" aria-label="Project sections">
-        <a href="#question"><span>01</span> Research Question</a>
-        <a href="#approach"><span>02</span> Approach</a>
-        <a href="#contributions"><span>03</span> My Contributions</a>
-        <a href="#progress"><span>04</span> Progress and Outputs</a>
-        <a href="#tools"><span>05</span> Methods and Tools</a>
-        <a href="#project-links"><span>06</span> Related Links</a>
-      </nav>
-
-      <section class="project-layout">
-        <article class="block" id="question">
-          <h2 data-step="01">Research Question</h2>
-          <p class="section-lead">
-            How can a team deliver a reproducible NOX directed-evolution project under competition deadlines? I led this project while balancing experimental rigor with strict deadlines and deliverables.
-          </p>
-          <h3>Motivation</h3>
-          <p class="section-lead">
-            Under competition deadlines, integrating multistage experimental workflows can expose bottlenecks in construct generation and protocol reproducibility.
-          </p>
-        </article>
-
-        <article class="block" id="approach">
-          <h2 data-step="02">Approach</h2>
-          <ul class="bullets">
+            </div><h3>Approach</h3><ul class="bullets">
             <li>Coordinated project planning across experimental design, data analysis, and presentation of the findings.</li>
             <li>Diagnosed workflow bottlenecks and prioritized improvements in construct generation and protocol reliability.</li>
             <li>Kept documentation and presentation milestones on schedule.</li>
-          </ul>
-        </article>
-
-        <article class="block block-contributions" id="contributions">
-          <h2 data-step="03">My Contributions</h2>
-          <ul class="bullets">
-            <li>Led team decisions and coordinated resources.</li>
-            <li>Aligned the technical work with competition judging criteria and communication goals.</li>
-            <li>Brought separate tasks together into a coherent project with coordinated deliverables.</li>
-          </ul>
-        </article>
-
-        <article class="block" id="progress">
-          <h2 data-step="04">Progress and Outputs</h2>
-          <ul class="bullets">
-            <li>Delivered an integrated directed-evolution project within the competition’s deadlines and requirements.</li>
-            <li>Improved the reliability of the team’s workflow and strengthened its attention to experimental reproducibility.</li>
-            <li>Received Second Prize in the national undergraduate life sciences competition.</li>
-          </ul>
-        </article>
-
-        <article class="block" id="tools">
-          <h2 data-step="05">Methods and Tools</h2>
-          <ul class="bullets">
+          </ul><h3>Methods and tools</h3><ul class="bullets">
             <li>Project leadership in interdisciplinary research teams</li>
             <li>Troubleshooting experimental workflows and managing risks to data quality</li>
             <li>Scientific communication and presentations organized around the evidence</li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="project-resources block" id="project-links">
-        <h2 data-step="06">Related Links</h2>
-        <ul class="resource-list">
+          </ul></div></details>
+<section id="project-links"><h2>Further reading</h2><ul class="resource-list">
           <li><span class="resource-type">Related project</span><a href="nox-directed-evolution.html">NOX Engineering for NAD⁺ Regeneration and H₂O₂ Supply <span class="external-arrow" aria-hidden="true">→</span></a></li>
           <li><span class="resource-type">Institution</span><a href="https://english.hust.edu.cn/" target="_blank" rel="noreferrer">Huazhong University of Science and Technology <span class="external-arrow" aria-hidden="true">↗</span></a></li>
-        </ul>
-      </section>
-
-      <nav class="project-navigation" aria-label="Continue exploring research">
+        </ul></section>
+<nav class="project-navigation" aria-label="Continue exploring research">
         <a class="project-nav-back" href="../index.html#research">All Research Projects</a>
         <a class="project-next" href="rfd3-symmetric-assemblies.html">
           <span class="next-label">Next Project</span>
-          <strong>Algorithms for Protein Assembly Design</strong>
+          <strong>RFD3-Mosaic</strong>
           <span class="next-arrow" aria-hidden="true">→</span>
         </a>
       </nav>
-
-      <footer class="footer">© <span id="year"></span> Haixi Zhao</footer>
-    </main>
-    <script src="../scripts/main.js?v=20261003h"></script>
-  </body>
-</html>
+<footer>© <span id="year">2026</span> Haixi Zhao</footer>
+</main>
+<script src="../scripts/main.js?v=20261003h"></script>
+<script src="../scripts/study.js?v=2"></script>
+</body></html>

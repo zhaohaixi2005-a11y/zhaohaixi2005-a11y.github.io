@@ -1,147 +1,77 @@
 <!doctype html>
 <html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NADH Oxidase Engineering | Haixi Zhao</title>
-    <meta name="description" content="Structure-guided engineering of NADH oxidases for NAD+ regeneration and H2O2 supply in lignin degradation, with related publications and ongoing research." />
+    <meta name="description" content="Structure-guided engineering of NADH oxidases for NAD+ regeneration and H2O2 supply in lignin degradation, with related publications and ongoing research.">
     <script>(function(){var theme="light";try{var saved=localStorage.getItem("haixi-theme");if(saved==="dark")theme="dark";}catch(e){}document.documentElement.dataset.theme=theme;})();</script>
-    <link rel="stylesheet" href="../styles/project.css?v=mosaic1" />
+    <link rel="stylesheet" href="../styles/study.css?v=2">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   </head>
-  <body>
-    <main class="project-shell">
-      <header class="topbar">
+<body><main class="sheet" data-project="nox-directed-evolution">
+<header class="topbar">
         <a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="36" height="36">Haixi Zhao</a>
-        <div class="header-controls"><a class="backlink" href="../index.html#research">Back to Research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg data-theme-icon="night" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button></div>
+        <div class="header-controls"><a class="backlink" href="../index.html#research">All research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><svg data-theme-icon="night" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"></path></svg></button></div>
       </header>
-
-      <section class="project-header">
-        <div class="project-header-grid">
-          <div>
-            <p class="kicker">Research Project 04</p>
-            <h1 class="project-title">NADH Oxidase Engineering for NAD⁺ Regeneration and H₂O₂ Supply</h1>
-            <p class="project-summary">
-              This project combines structure-guided engineering and directed evolution of NADH oxidases (NOX), with the aim of improving FAD retention and controlling H₂O₂ supply in lignin-degradation cascades.
-            </p>
-            <div class="project-meta-row">
-              <span class="project-pill">Mar 2024 - Present</span>
-              <span class="project-pill">Research Project</span>
-            </div>
-          </div>
-          <aside class="project-academic-card">
-            <h2>Project Context</h2>
-            <div class="academic-stack">
-              <div class="academic-item project-institution">
-                <span class="academic-label">Project Institution</span>
-                <a class="institution-link" href="https://english.hust.edu.cn/" target="_blank" rel="noreferrer" aria-label="Huazhong University of Science and Technology official website">
-                  <svg class="hust-day-lockup brand-light" viewBox="0 0 280 72" width="280" height="72" aria-hidden="true" focusable="false"><svg x="0" y="4" width="84" height="64" viewBox="0 0 712 539" preserveAspectRatio="xMinYMid meet" overflow="hidden"><image href="../assets/institutions/hust-lockup.png" width="1707" height="539"></image></svg><svg x="96" y="4" width="184" height="64" viewBox="735 164 975 244" preserveAspectRatio="xMinYMid meet" overflow="hidden"><image href="../assets/institutions/hust-lockup.png" width="1707" height="539"></image></svg></svg><img class="institution-mark brand-dark" src="../assets/institutions/hust-white.png" alt="" width="400" height="94" />
-                  <strong class="institution-name">HUST</strong>
-                  <span class="external-arrow" aria-hidden="true">↗</span>
-                </a>
-              </div>
-              <div class="academic-item">
-                <span class="academic-label">Supervisor</span>
-                <div class="mentor-name">
-                  <a href="https://faculty.hust.edu.cn/yuhongbo1/zh_CN/index.htm" target="_blank" rel="noreferrer">Prof. Hongbo Yu<span class="external-arrow" aria-hidden="true">↗</span></a>
-                </div>
-              </div>
-            </div>
-          </aside>
-        </div>
-        <div class="tags">
+<section class="opening" id="question">
+ <div><p class="label">Research 04 &nbsp; / &nbsp; Mar 2024 – Present</p><h1>NADH oxidase <em>engineering</em></h1>
+ <p class="ask">Can improving FAD retention help NADH oxidase regenerate NAD⁺ and supply peroxide for lignin degradation?</p></div>
+ <div class="homebase"><a class="institution" href="https://english.hust.edu.cn/" title="Huazhong University of Science and Technology" aria-label="Huazhong University of Science and Technology" rel="noopener" target="_blank"><img class="brand-light" src="../assets/institutions/hust-lockup.png" alt=""><img class="brand-dark" src="../assets/institutions/hust-white.png" alt=""></a><a href="https://faculty.hust.edu.cn/yuhongbo1/zh_CN/index.htm" class="adviser" target="_blank" rel="noopener noreferrer">Prof. Hongbo Yu</a></div>
+</section>
+<section class="feature" aria-label="NADH oxidase model">
+ <div class="plate model" data-angle>
+   <div class="hero-visual">
+    <img class="protein-preview fixed" src="../assets/nox-ribbon.webp" alt="Predicted NADH oxidase dimer with gold cofactors">
+    <div class="protein-stage" id="protein-stage" data-pdb-source="../assets/pdb/dimer0057_nadh_fad.cif"></div>
+    <div class="sr" id="protein-fallback" role="status"></div>
+   </div>
+   <div class="views protein-mode-toggle" role="group" aria-label="Protein display mode">
+    <button type="button" class="protein-mode-button" data-protein-mode="cartoon" aria-pressed="true">Cartoon</button>
+    <button type="button" class="protein-mode-button" data-protein-mode="surface" aria-pressed="false">Surface</button>
+   </div>
+   <div class="views" role="group" aria-label="Structure views"><button type="button" data-view="nox-ribbon.webp" aria-pressed="true">Front</button><button type="button" data-view="nox-side.webp" aria-pressed="false">Side</button><button type="button" data-view="nox-top.webp" aria-pressed="false">Top</button></div>
+ </div>
+ <div class="story"><p class="label">Predicted dimer</p><h2>Two chains, <em>one enzyme</em></h2><p>NADH oxidase regenerates NAD⁺ as it reduces oxygen to hydrogen peroxide. We’re studying how the enzyme holds on to FAD.</p><div class="key"><span>Chain A</span><span class="rose">Chain B</span><span class="gold">NAD &amp; FAD</span></div>
+ <p class="hint" data-model-tip>Choose a view to inspect the dimer.</p></div>
+ </section><p class="credit">Prediction shown in colored molecular representations, subject to the <a href="https://alphafoldserver.com/output-terms" class="" target="_blank" rel="noopener noreferrer">AlphaFold Server output terms</a>.</p>
+<div class="summary">
+ <div id="contributions"><h2>My role</h2><p>I screened NADH oxidases and combined sequence analysis, docking and molecular dynamics to identify residues involved in NADH and FAD recognition.</p></div>
+ <div id="progress"><h2>Project status</h2><p>We are evaluating candidate variants for use in lignin degradation.</p></div>
+</div>
+<details class="notes" id="approach"><summary>Methods and project notes</summary><div class="notebody" id="tools"><div class="tags">
           <span class="tag">NAD⁺ Regeneration</span>
           <span class="tag">Molecular Docking</span>
           <span class="tag">Molecular Dynamics</span>
           <span class="tag">Directed Evolution</span>
-        </div>
-      </section>
-
-      <figure class="trajectory-demo"><div class="hero-visual">
-        <img class="protein-preview" src="../assets/protein-preview.svg" width="800" height="600" alt="Alpha-carbon trace of the predicted NOX dimer, with NAD and FAD cofactors" fetchpriority="high" />
-        <div id="protein-stage" class="protein-stage" data-pdb-source="../assets/pdb/dimer0057_nadh_fad.cif"></div>
-        <div id="protein-fallback" class="protein-fallback" role="status">Loading interactive view…</div>
-        <div class="protein-mode-toggle" role="group" aria-label="Protein display mode"><button type="button" class="protein-mode-button is-active" data-protein-mode="cartoon" aria-pressed="true">Cartoon</button><button type="button" class="protein-mode-button" data-protein-mode="surface" aria-pressed="false">Surface</button></div>
-      </div>
-      <figcaption><h2>NADH oxidase <em>in 3D</em></h2><p>This model shows a predicted NOX dimer with NAD and FAD cofactors. In browsers with WebGL, you can rotate the structure and switch between ribbon and surface views.</p></figcaption></figure>
-      <nav class="project-toc" aria-label="Project sections">
-        <a href="#question"><span>01</span> Research Question</a>
-        <a href="#approach"><span>02</span> Approach</a>
-        <a href="#contributions"><span>03</span> My Contributions</a>
-        <a href="#progress"><span>04</span> Progress and Publications</a>
-        <a href="#tools"><span>05</span> Methods and Tools</a>
-        <a href="#project-links"><span>06</span> Related Links</a>
-      </nav>
-
-      <section class="project-layout">
-        <article class="block" id="question">
-          <h2 data-step="01">Research Question</h2>
-          <p class="section-lead">
-            Can engineering the NOX–FAD interface improve cofactor retention and catalytic performance to support NAD⁺ regeneration and H₂O₂ supply in a coupled lignin-degradation system?
-          </p>
-          <h2>Motivation</h2>
-          <p class="section-lead">
-            H₂O₂-producing NADH oxidases oxidize NADH to NAD⁺ while reducing oxygen to peroxide. To couple this reaction with lignin degradation, enzyme activity, cofactor interactions, and peroxide supply must be considered together.
-          </p>
-        </article>
-
-        <article class="block" id="approach">
-          <h2 data-step="02">Approach</h2>
-          <ul class="bullets">
+        </div><h3>Approach</h3><ul class="bullets">
             <li>Screen NOX isoforms and reaction systems for simultaneous NAD⁺ regeneration and H₂O₂ production.</li>
             <li>Combine <a href="https://www.megasoftware.net/" target="_blank" rel="noreferrer">MEGA-X</a> sequence alignment, docking, and thermodynamic interaction modeling to prioritize residues involved in NADH and FAD recognition.</li>
             <li>Use molecular dynamics, saturation mutagenesis, and directed evolution to investigate and remodel the NOX–FAD interface.</li>
             <li>Evaluate candidate variants for potential improvements in catalytic efficiency and H₂O₂ production in lignin-degradation systems.</li>
-          </ul>
-        </article>
-
-        <article class="block block-contributions" id="contributions">
-          <h2 data-step="03">My Contributions</h2>
-          <ul class="bullets">
-            <li>Screened NOX isoforms and reaction systems for a workflow that couples NAD⁺ regeneration with peroxide supply.</li>
-            <li>Integrated sequence analysis, docking, and interaction models to prioritize residues involved in substrate and cofactor recognition.</li>
-            <li>Applied molecular dynamics and mutation strategies to study FAD retention and prioritize engineering candidates.</li>
-          </ul>
-        </article>
-
-        <article class="block" id="progress">
-          <h2 data-step="04">Progress and Publications</h2>
-          <ul class="bullets">
-            <li>Ongoing evaluation of variants for lignin-degradation cascades is guided by computational residue prioritization and mutagenesis.</li>
-            <li><strong>Published paper (2026):</strong> “From oxygen detoxification to peroxide supply: Microbial NADH oxidases in redox physiology and H₂O₂-coupled biocatalysis.” <em>Microbiological Research</em>. <a href="https://doi.org/10.1016/j.micres.2026.128741" target="_blank" rel="noreferrer">DOI: 10.1016/j.micres.2026.128741</a>.</li>
-            <li><strong>Coauthored manuscript under review:</strong> “An enzyme cascade of pre-oxidation and in situ H₂O₂ generation enables LiP-driven lignin dimer depolymerization.” Submitted to <em>Journal of Agricultural and Food Chemistry</em>.</li>
-          </ul>
-        </article>
-
-        <article class="block" id="tools">
-          <h2 data-step="05">Methods and Tools</h2>
-          <ul class="bullets">
+          </ul><h3>Methods and tools</h3><ul class="bullets">
             <li><a href="https://www.megasoftware.net/" target="_blank" rel="noreferrer">MEGA-X</a>, molecular docking, and molecular dynamics</li>
             <li>Modeling of substrate and cofactor interactions</li>
             <li>Saturation mutagenesis and directed evolution</li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="project-resources block" id="project-links">
-        <h2 data-step="06">Related Links</h2>
-        <ul class="resource-list">
+          </ul><h3>Research progress</h3><ul class="bullets">
+            <li>Ongoing evaluation of variants for lignin-degradation cascades is guided by computational residue prioritization and mutagenesis.</li>
+            <li><strong>Published paper (2026):</strong> “From oxygen detoxification to peroxide supply: Microbial NADH oxidases in redox physiology and H₂O₂-coupled biocatalysis.” <em>Microbiological Research</em>. <a href="https://doi.org/10.1016/j.micres.2026.128741" target="_blank" rel="noreferrer">DOI: 10.1016/j.micres.2026.128741</a>.</li>
+            <li><strong>Coauthored manuscript under review:</strong> “An enzyme cascade of pre-oxidation and in situ H₂O₂ generation enables LiP-driven lignin dimer depolymerization.” Submitted to <em>Journal of Agricultural and Food Chemistry</em>.</li>
+          </ul></div></details>
+<section id="project-links"><h2>Further reading</h2><ul class="resource-list">
           <li><span class="resource-type">Publication</span><a href="https://doi.org/10.1016/j.micres.2026.128741" target="_blank" rel="noreferrer">Review of NADH Oxidases · Microbiological Research <span class="external-arrow" aria-hidden="true">↗</span></a></li>
           <li><span class="resource-type">Faculty</span><a href="https://faculty.hust.edu.cn/yuhongbo1/zh_CN/index.htm" target="_blank" rel="noreferrer">Hongbo Yu · HUST <span class="external-arrow" aria-hidden="true">↗</span></a></li>
-        </ul>
-      </section>
-
-      <nav class="project-navigation" aria-label="Continue exploring research">
+        </ul></section>
+<nav class="project-navigation" aria-label="Continue exploring research">
         <a class="project-nav-back" href="../index.html#research">All Research Projects</a>
         <a class="project-next" href="hypoxia-organoids.html">
           <span class="next-label">Next Project</span>
-          <strong>Profiling Hypoxia Responses in Colonic Organoids</strong>
+          <strong>Colonic organoids under hypoxia</strong>
           <span class="next-arrow" aria-hidden="true">→</span>
         </a>
       </nav>
-
-      <footer class="footer">© <span id="year"></span> Haixi Zhao</footer>
-    </main>
-    <script src="../scripts/main.js?v=20261003h"></script>
-  </body>
-</html>
+<footer>© <span id="year">2026</span> Haixi Zhao</footer>
+</main>
+<script src="../scripts/main.js?v=20261003h"></script>
+<script src="../scripts/study.js?v=2"></script>
+</body></html>

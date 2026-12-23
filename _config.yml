@@ -1,0 +1,3 @@
+# Keep the CV out of GitHub Pages, including its former direct URL.
+exclude:
+  - assets/HAIXI_CV.pdf

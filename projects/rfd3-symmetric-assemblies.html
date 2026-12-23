@@ -1,151 +1,71 @@
 <!doctype html>
 <html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Protein Assembly Design Algorithms | Haixi Zhao</title>
-    <meta name="description" content="Algorithm development for programmable protein assembly design: task representation, compilation, and constraint-preserving diffusion sampling with RFdiffusion3." />
+    <meta name="description" content="Algorithm development for programmable protein assembly design: task representation, compilation, and constraint-preserving diffusion sampling with RFdiffusion3.">
     <script>(function(){var theme="light";try{var saved=localStorage.getItem("haixi-theme");if(saved==="dark")theme="dark";}catch(e){}document.documentElement.dataset.theme=theme;})();</script>
-    <link rel="stylesheet" href="../styles/project.css?v=mosaic1" />
+    <link rel="stylesheet" href="../styles/study.css?v=2">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  </head>
-  <body>
-    <main class="project-shell">
-      <header class="topbar">
+  <link rel="stylesheet" href="../styles/film.css?v=2"><script defer src="../scripts/film.js?v=2"></script></head>
+<body><main class="sheet" data-project="rfd3-symmetric-assemblies">
+<header class="topbar">
         <a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="36" height="36">Haixi Zhao</a>
-        <div class="header-controls"><a class="backlink" href="../index.html#research">Back to Research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg data-theme-icon="night" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button></div>
+        <div class="header-controls"><a class="backlink" href="../index.html#research">All research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><svg data-theme-icon="night" viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"></path></svg></button></div>
       </header>
-
-      <section class="project-header">
-        <div class="project-header-grid">
-          <div>
-            <p class="kicker">Research Project 01</p>
-            <h1 class="project-title">Algorithms for Protein Assembly Design</h1>
-            <p class="project-summary">
-              I am developing methods for programmable protein assembly design. My <a href="https://github.com/RosettaCommons/foundry/blob/production/models/rfd3/README.md" target="_blank" rel="noreferrer">RFdiffusion3</a>-based framework, RFD3-Mosaic, combines a task compiler with diffusion sampling algorithms that preserve structural constraints.
-            </p>
-            <div class="project-meta-row">
-              <span class="project-pill">Jul 2026 - Present</span>
-              <span class="project-pill">Research Intern</span>
-            </div>
-          </div>
-          <aside class="project-academic-card">
-            <h2>Project Context</h2>
-            <div class="academic-stack">
-              <div class="academic-item project-institution">
-                <span class="academic-label">Project Institution</span>
-                <a class="institution-link" href="https://www.lmu.de/en/" target="_blank" rel="noreferrer" aria-label="LMU Munich official website">
-                  <img class="institution-mark" src="../assets/institutions/lmu.svg" alt="" width="362" height="171" />
-                  <strong class="institution-name">LMU MUNICH</strong>
-                  <span class="external-arrow" aria-hidden="true">↗</span>
-                </a>
-              </div>
-              <div class="academic-item">
-                <span class="academic-label">Supervisor</span>
-                <div class="mentor-name">
-                  <a href="https://khmelinskaia.cup.uni-muenchen.de/ourteam/khmelinskaia/" target="_blank" rel="noreferrer">Prof. Alena Khmelinskaia<span class="external-arrow" aria-hidden="true">↗</span></a>
-                </div>
-                <p class="lab-link"><a href="https://khmelinskaia.cup.uni-muenchen.de/" target="_blank" rel="noreferrer">Khmelinskaia Lab<span class="external-arrow" aria-hidden="true">↗</span></a></p>
-                <p class="lab-link"><a href="https://khmelinskaia.cup.uni-muenchen.de/ourteam/" target="_blank" rel="noreferrer">My lab profile<span class="external-arrow" aria-hidden="true">↗</span></a></p>
-              </div>
-            </div>
-          </aside>
-        </div>
-        <div class="tags">
+<section class="opening" id="question">
+ <div><p class="label">Research 01 &nbsp; / &nbsp; Jul 2026 – Present</p><h1>RFD3-<em>Mosaic</em></h1>
+ <p class="ask">Can a model build a symmetric protein assembly around an interface we want to keep?</p></div>
+ <div class="homebase"><a class="institution" href="https://www.lmu.de/en/" title="LMU Munich" aria-label="LMU Munich" rel="noopener" target="_blank"><img class="institution-mark" src="../assets/institutions/lmu.svg" alt="" width="362" height="171"></a><a href="https://khmelinskaia.cup.uni-muenchen.de/ourteam/khmelinskaia/" class="adviser" target="_blank" rel="noopener noreferrer">Prof. Alena Khmelinskaia</a></div>
+</section>
+<section data-motion class="feature movie" aria-label="Mosaic animation">
+ <div class="plate"><video preload="none" playsinline muted poster="../assets/mosaic/final.png" aria-label="An interface seed surrounded by noise resolves into a three-chain structure">
+ <source src="../assets/mosaic/mobile.mp4" media="(max-width:640px)" type="video/mp4"><source src="../assets/mosaic/mosaic.mp4" type="video/mp4"></video>
+ <button type="button" class="again" hidden title="Replay animation" aria-label="Replay animation"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 1.8 7.5M3 4v6h6"/></svg><span>Replay</span></button><p hidden class="filmFallback">Final structure shown</p></div>
+ <div class="story"><p class="label">LHD101 &nbsp; / &nbsp; C₃ symmetry</p><h2>From seed <em>to assembly</em></h2>
+ <p>One design, interpolated across 49 saved steps. Select a stage to hold its frame.</p>
+ <div class="scenes"><button type="button" data-still="0.12" aria-pressed="false"><i></i><span>Interface seed</span></button><button type="button" data-still="3.05" aria-pressed="false"><i></i><span>Noisy coordinates</span></button><button type="button" data-still="11.72" aria-pressed="false"><i></i><span>Three-chain assembly</span></button></div>
+ <p class="hint">The dots include virtual sites. The ribbons trace the predicted backbone.</p></div></section>
+<div class="summary">
+ <div id="contributions"><h2>My role</h2><p>I developed Mosaic to translate requirements for protein shape, symmetry and connectivity into rules that guide RFdiffusion3.</p></div>
+ <div id="progress"><h2>Project status</h2><p>The example shows an assembly with threefold symmetry. I’m evaluating how reliably new scaffolds preserve the intended interfaces.</p></div>
+</div>
+<details class="notes" id="approach"><summary>Methods and project notes</summary><div class="notebody" id="tools"><div class="tags">
           <a class="tag" href="https://github.com/RosettaCommons/foundry/blob/production/models/rfd3/README.md" target="_blank" rel="noreferrer">RFdiffusion3</a>
           <span class="tag">Programmable Constraints</span>
           <span class="tag">Symmetry-Coupled Sampling</span>
           <span class="tag">SE(3) Mobility</span>
-        </div>
-      </section>
-
-      <figure class="trajectory-demo">
-        <video playsinline muted preload="none" poster="../assets/mosaic/final.png" controls aria-label="RFD3-Mosaic C3 assembly, LHD101">
-          <source src="../assets/mosaic/mobile.mp4" media="(max-width:640px)" type="video/mp4">
-          <source src="../assets/mosaic/mosaic.mp4" type="video/mp4">
-        </video>
-        <figcaption><h2>RFD3-Mosaic <em>in motion</em></h2><p>Three pairs of interface fragments guide a C₃ assembly. The dots show noisy model coordinates, including virtual sites. The ribbons show the predicted backbone.</p><p>The animation interpolates between 49 saved steps of one LHD101 design. The colors identify the three chains as the model takes shape.</p></figcaption>
-      </figure>
-      <nav class="project-toc" aria-label="Project sections">
-        <a href="#question"><span>01</span> Research Question</a>
-        <a href="#approach"><span>02</span> Approach</a>
-        <a href="#contributions"><span>03</span> My Contributions</a>
-        <a href="#progress"><span>04</span> Progress and Outputs</a>
-        <a href="#tools"><span>05</span> Methods and Tools</a>
-        <a href="#project-links"><span>06</span> Related Links</a>
-      </nav>
-
-      <section class="project-layout">
-        <article class="block" id="question">
-          <h2 data-step="01">Research Question</h2>
-          <p class="section-lead">
-            How can protein assembly specifications be compiled into diffusion sampling algorithms that preserve structural constraints while generating new scaffolds and interfaces?
-          </p>
-          <h2>Motivation</h2>
-          <p class="section-lead">
-            Protein assembly tasks combine requirements at several scales: motifs and interface geometry, component connectivity, symmetry, and topology. The methodological challenge is to represent these requirements together and translate them into sampling rules that maintain the specified relationships as new structures are generated.
-          </p>
-        </article>
-
-        <article class="block" id="approach">
-          <h2 data-step="02">Approach</h2>
-          <ul class="bullets">
+        </div><h3>Approach</h3><ul class="bullets">
             <li>Compile declarative specifications of components, motifs, interface roles, connectivity, symmetry, and topology into executable RFD3 conditioning programs.</li>
             <li>Formulate backbone diffusion in terms of symmetry-coupled residue orbits and constraint groups, propagating geometric relationships throughout sampling.</li>
             <li>Use group-constrained SE(3) transformations to reposition mobile or partially constrained components while keeping fixed components in place and preserving internal geometry.</li>
             <li>Combine denoising of local neighborhoods with geometric constraints to scaffold motifs and build assemblies containing both preserved and newly generated interfaces.</li>
-          </ul>
-        </article>
-
-        <article class="block block-contributions" id="contributions">
-          <h2 data-step="03">My Contributions</h2>
-          <ul class="bullets">
-            <li>Developed a declarative representation of protein assembly tasks and a compiler that turns structural requirements into executable RFD3 conditioning programs.</li>
-            <li>Reformulated diffusion sampling using symmetry-coupled residue orbits and constraint groups to propagate motifs, interfaces, and higher-order geometric constraints.</li>
-            <li>Introduced group-constrained SE(3) mobility and local-neighborhood denoising to couple component placement with scaffold generation.</li>
-          </ul>
-        </article>
-
-        <article class="block" id="progress">
-          <h2 data-step="04">Progress and Outputs</h2>
-          <ul class="bullets">
+          </ul><h3>Methods and tools</h3><ul class="bullets">
+            <li><a href="https://github.com/RosettaCommons/foundry/blob/production/models/rfd3/README.md" target="_blank" rel="noreferrer">RFdiffusion3</a> and programmable conditioning</li>
+            <li>Symmetry-coupled diffusion and group-constrained SE(3) transformations</li>
+            <li>Analysis of interface geometry, connectivity, and constraint preservation</li>
+          </ul><h3>Research progress</h3><ul class="bullets">
             <li>The framework covers de novo oligomer generation, motif- and interface-conditioned scaffolding, and multi-interface tasks.</li>
             <li>Supported symmetries include cyclic, dihedral, polyhedral, and helical arrangements for rings, cages, and higher-order assemblies.</li>
             <li>Ongoing computational evaluation focuses on preserving geometry and symmetry while generating new scaffolds and interfaces.</li>
             <li><a href="https://github.com/zhaohaixi2005-a11y/rfd3-mosaic" target="_blank" rel="noreferrer">Explore the RFD3-Mosaic repository</a></li>
-          </ul>
-        </article>
-
-        <article class="block" id="tools">
-          <h2 data-step="05">Methods and Tools</h2>
-          <ul class="bullets">
-            <li><a href="https://github.com/RosettaCommons/foundry/blob/production/models/rfd3/README.md" target="_blank" rel="noreferrer">RFdiffusion3</a> and programmable conditioning</li>
-            <li>Symmetry-coupled diffusion and group-constrained SE(3) transformations</li>
-            <li>Analysis of interface geometry, connectivity, and constraint preservation</li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="project-resources block" id="project-links">
-        <h2 data-step="06">Related Links</h2>
-        <ul class="resource-list">
+          </ul></div></details>
+<section id="project-links"><h2>Further reading</h2><ul class="resource-list">
           <li><span class="resource-type">Code</span><a href="https://github.com/zhaohaixi2005-a11y/rfd3-mosaic" target="_blank" rel="noreferrer">RFD3-Mosaic repository <span class="external-arrow" aria-hidden="true">↗</span></a></li>
           <li><span class="resource-type">Lab</span><a href="https://khmelinskaia.cup.uni-muenchen.de/" target="_blank" rel="noreferrer">Khmelinskaia Lab <span class="external-arrow" aria-hidden="true">↗</span></a></li>
           <li><span class="resource-type">My Profile</span><a href="https://khmelinskaia.cup.uni-muenchen.de/ourteam/" target="_blank" rel="noreferrer">Haixi Zhao · Khmelinskaia Lab Team <span class="external-arrow" aria-hidden="true">↗</span></a></li>
-        </ul>
-      </section>
-
-      <nav class="project-navigation" aria-label="Continue exploring research">
+        </ul></section>
+<nav class="project-navigation" aria-label="Continue exploring research">
         <a class="project-nav-back" href="../index.html#research">All Research Projects</a>
         <a class="project-next" href="ptm-capture-binders.html">
           <span class="next-label">Next Project</span>
-          <strong>De Novo Design of Binders for PTM Capture</strong>
+          <strong>Binders for Lys-LCA capture</strong>
           <span class="next-arrow" aria-hidden="true">→</span>
         </a>
       </nav>
-
-      <footer class="footer">© <span id="year"></span> Haixi Zhao</footer>
-    </main>
-    <script src="../scripts/main.js?v=20261003h"></script>
-  </body>
-</html>
+<footer>© <span id="year">2026</span> Haixi Zhao</footer>
+</main>
+<script src="../scripts/main.js?v=20261003h"></script>
+<script src="../scripts/study.js?v=2"></script>
+</body></html>
