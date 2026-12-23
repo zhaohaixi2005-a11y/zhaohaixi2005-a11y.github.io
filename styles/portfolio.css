@@ -39,11 +39,10 @@ h1,h2{font-family:Instrument,'Times New Roman',serif;font-weight:400;line-height
 h1{word-spacing:.052em;font-size:clamp(6.3rem,10.2vw,9.6rem);white-space:nowrap;margin:.15em 0 .13em -.025em}
 h1 em,h2 em{color:var(--accent);font-weight:400}h1 em{letter-spacing:-.044em}
 
-.phd-intro{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4em;font-size:clamp(1.08rem,1.52vw,1.44rem);font-weight:570;line-height:1.4;color:var(--accent);letter-spacing:-.02em}
-.phd-intro span{color:var(--muted)}
+.phd-intro{font-size:clamp(1.08rem,1.52vw,1.44rem);font-weight:570;line-height:1.4;color:var(--accent);letter-spacing:-.02em}
 .phd-intro a:hover{text-decoration:underline;text-underline-offset:.22em}
 .phd-intro+.lead{margin-top:.83em}
-@media(max-width:735px){.phd-intro{justify-content:center;font-size:clamp(.95rem,4.55vw,1.14rem);gap:.35em}}
+@media(max-width:735px){.phd-intro{text-align:center;font-size:clamp(.95rem,4.55vw,1.14rem)}}
 .lead{font-size:clamp(1.06rem,1.37vw,1.235rem);color:var(--soft);max-width:25.5em;line-height:1.6;margin:1.27em 0 1.8em;letter-spacing:-.011em;text-wrap:pretty}
 .actions{gap:.78rem}.primary{background:var(--ink);color:var(--bg);border-radius:3rem;padding:0 1.65rem;min-height:50px;font-weight:570;font-size:1rem;margin-right:.35rem}.primary:hover{transform:translateY(-2px);color:var(--bg);background:var(--accent);box-shadow:0 9px 26px #344f9825}
 .actions .icon{width:48px;height:48px;border:1px solid var(--fine)}
@@ -103,7 +102,7 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
  .bio-copy p{font-size:clamp(1.2rem,4.9vw,1.4rem);line-height:1.48;margin-top:1em}
  .identity{margin-top:1.12rem}
 }
-.bio-copy a:not(.sbms-name),.bio-copy time{white-space:nowrap}
+.bio-copy a,.bio-copy time{white-space:nowrap}
 
 .portrait{display:grid;place-items:center}.compete{display:grid;grid-template-columns:32% 1fr;gap:1rem;border-top:1px solid var(--fine);padding:1.7rem 0}
 .compete>span{color:var(--accent);font-weight:580}.compete p{margin-top:.3rem}
@@ -292,7 +291,7 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 @media(min-width:981px){.reading{container-type:normal;grid-row:span 2;grid-template-rows:subgrid}}
 .source-paper{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.4rem;padding:2.5% 3.75% 3%;background:linear-gradient(white 78%,#f3f4f4);border-bottom:1px solid #dce1e4}
 .paper-preview{width:100%;height:auto;flex:none}
-.reading:nth-child(2) .paper-preview{margin-block:auto;width:97%}
+.reading:has(.reading-pdf) .paper-preview{margin-block:auto;width:97%}
 .read-source{align-self:flex-end;display:flex;align-items:center;gap:.44em;background:#314849;color:white;font-weight:500;letter-spacing:.065em;text-transform:uppercase;font-size:clamp(.55rem,.705vw,.66rem);line-height:1.2;padding:.73em 1.05em;white-space:nowrap;transition:background-color .22s}
 .read-source span{font-size:1.3em;line-height:.9}
 .source-paper:hover .read-source,.source-paper:focus-visible .read-source{background:#152734}
