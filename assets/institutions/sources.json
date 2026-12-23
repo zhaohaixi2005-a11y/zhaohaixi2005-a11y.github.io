@@ -228,6 +228,22 @@
       ],
       "verification": "Official homepage/header-script image reference. Original PNG bytes copied unchanged; alpha includes fully transparent pixels.",
       "notes": "Official white full university wordmark variant for dark surfaces. Preserve native image geometry."
+    },
+    {
+      "file": "rosetta-commons.png",
+      "institution": "Rosetta Commons",
+      "retrieved_on": "2026-12-23",
+      "source_type": "official website",
+      "official_page": "https://rosettacommons.org/events/rcasia/",
+      "source_asset": "https://rosettacommons.org/wp-content/uploads/2023/06/rosetta-commons-logo.png",
+      "sha256": "f602a82e624e5f66f9afecdd6d0165edcd7ccf454ada1adbf5a6de8f3e5d2c7a",
+      "bytes": 23638,
+      "transparent_background": true,
+      "dimensions_px": [
+        255,
+        78
+      ],
+      "verification": "Unmodified wordmark used to identify the Rosetta Commons member labs."
     }
   ]
 }
