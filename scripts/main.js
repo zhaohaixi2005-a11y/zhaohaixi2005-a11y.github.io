@@ -489,7 +489,7 @@
 
   function initSectionNavigation() {
     if (!("IntersectionObserver" in window)) return;
-    var sectionIds = ["research", "publications", "about", "competitions", "contact"];
+    var sectionIds = ["research", "literature", "publications", "about", "competitions", "contact"];
     var navigation = Array.prototype.slice.call(document.querySelectorAll('.navlinks a[href^="#"]'))
       .map(function (link) {
         var id = link.getAttribute("href").slice(1);
