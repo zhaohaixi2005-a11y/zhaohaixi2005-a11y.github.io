@@ -244,6 +244,28 @@
         78
       ],
       "verification": "Unmodified wordmark used to identify the Rosetta Commons member labs."
+    },
+    {
+      "file": "hku.svg",
+      "institution": "The University of Hong Kong",
+      "retrieved_on": "2026-12-23",
+      "source_type": "official website header",
+      "official_page": "https://www.hku.hk/",
+      "source_asset": "https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--ab60b06d-817d-484d-9197-cdc08e90764e/logo-hku-header-new.svg",
+      "sha256": "29a2d7ec558ff5a1250076cd5bf6ac1b90c9343f2e372b2b56283884046855dd",
+      "bytes": 73557,
+      "verification": "Original bilingual horizontal SVG, copied unchanged from the university’s header."
+    },
+    {
+      "file": "hku-white.svg",
+      "institution": "The University of Hong Kong",
+      "retrieved_on": "2026-12-23",
+      "source_type": "official website footer",
+      "official_page": "https://www.hku.hk/",
+      "source_asset": "https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--cd53d47f-a85b-4d84-947a-0511ceb33794/logo-hku-footer-new.svg",
+      "sha256": "bb6f5e1d9914068e36a6cb03a28a504f40655107785406a12677f4417534a341",
+      "bytes": 48673,
+      "verification": "Original bilingual horizontal SVG, copied unchanged from the university’s footer."
     }
   ]
 }
