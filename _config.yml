@@ -1,3 +1,5 @@
-# Keep the CV out of GitHub Pages, including its former direct URL.
+# Keep unused assets out of GitHub Pages.
 exclude:
   - assets/HAIXI_CV.pdf
+  - assets/institutions/hku.svg
+  - assets/institutions/hku-white.svg
