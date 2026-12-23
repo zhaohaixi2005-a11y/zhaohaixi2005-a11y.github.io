@@ -163,6 +163,10 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 
 .featured{margin-bottom:2.85rem}
 .featured .where{margin-top:1.2rem}
+.featured .where span{display:inline-flex;align-items:center;gap:.5em}
+.featured .where img{width:auto;height:1.65em;flex:none}
+.featured .where img[src$="lmu.svg"]{height:1.48em}
+[data-theme=dark] .featured .where img:not([src$=".svg"]){background:#fff;border-radius:50%}
 .featured h3{font-size:clamp(1.4rem,2vw,1.85rem)}
 .featured p{margin-top:.4rem;max-width:46ch}
 .project.entry{grid-column:1/-1;border-top:1px solid var(--fine)}
@@ -257,35 +261,36 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 .lablinks a:hover span:last-child{transform:translate(2px,-2px)}
 .conferences{grid-column:1/-1;border-left:2px solid var(--blue);padding-left:1.6rem;display:grid;grid-template-columns:21% 1fr;gap:1rem;align-items:center}
 .conferences h3{font:400 clamp(2rem,2.85vw,2.9rem)/1.1 Instrument,Georgia,serif;letter-spacing:-.014em}
-#labs .conferences p{font-size:1rem}
-/* Field reading. A linked title page sits above each research interest. */
-#literature{--shelf:#e5ebf2;--sheet:#fff;--note:#faf9f4;--rule:#c3cdd9;background:var(--shelf)}
-[data-theme=dark] #literature{--shelf:#202940;--sheet:#121a2c;--note:#192238;--rule:#3c4963}
-.lit-head,.paper-mast,.publine{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
-.lit-head{padding-bottom:1.6rem;border-bottom:1px solid var(--rule);margin-bottom:clamp(1.7rem,3.2vw,3.3rem);flex-wrap:wrap}
+.conference-rows a{display:grid;grid-template-columns:38% 1fr auto;align-items:baseline;gap:1rem;padding:.77rem 0;line-height:1.45}
+.conference-rows a+a{border-top:1px solid var(--fine)}
+.conference-rows strong{font-weight:560;color:var(--accent)}
+.conference-rows span{font-size:.97rem;color:var(--soft)}
+.conference-rows span:last-child{color:var(--accent);font-size:1.12rem}
+.conference-rows a:hover strong{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:980px){
+ .conference-rows a{grid-template-columns:1fr auto;gap:.27rem .6rem}
+ .conference-rows span:last-child{grid-row:1;grid-column:2}
+ .conference-rows span:first-of-type{grid-column:1/-1;font-size:.91rem}
+}
+/* Screenshots of the article headings, paired with personal reading notes. */
+#literature{--shelf:#e3e9ef;--note:#f9f8f2;--rule:#c3cdd9;background:var(--shelf)}
+[data-theme=dark] #literature{--shelf:#202940;--note:#192238;--rule:#3c4963}
+.lit-head{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding-bottom:1.6rem;border-bottom:1px solid var(--rule);margin-bottom:clamp(1.7rem,3.2vw,3.3rem);flex-wrap:wrap}
 .lit-head p{font-size:clamp(1rem,1.4vw,1.24rem);color:var(--soft)}
 .reading-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(1rem,1.6vw,1.75rem)}
-.reading{--pad:clamp(1.25rem,1.93vw,1.85rem);display:grid;grid-template-rows:subgrid;grid-row:span 2;border:1px solid color-mix(in srgb,var(--rule) 70%,transparent);background:var(--note)}
-.source-paper{display:flex;flex-direction:column;gap:1rem;align-items:stretch;padding:var(--pad);background:var(--sheet);color:var(--ink);border-bottom:1px solid var(--fine)}
-.paper-mast{align-items:center;border-bottom:1.6px solid var(--ink);padding-bottom:.6rem}
-.reading:nth-child(2) .paper-mast i{color:#b12d36}
-.reading:nth-child(3) .paper-mast i{color:#8a3e2a;font-family:DM,Arial,sans-serif;font-weight:540}
-[data-theme=dark] .reading:nth-child(2) .paper-mast i{color:#ff979d}
-[data-theme=dark] .reading:nth-child(3) .paper-mast i{color:#eeab90}
-.paper-mast i{font:700 clamp(1.5rem,1.98vw,1.95rem)/1 Georgia,'Times New Roman',serif;letter-spacing:-.055em}
-.paper-mast span{font-size:.76rem;color:var(--muted)}
-.source-paper h3{font:600 clamp(1.22rem,1.62vw,1.55rem)/1.18 Georgia,'Times New Roman',serif;letter-spacing:-.023em;text-wrap:pretty}
-.source-paper:hover{color:var(--ink)}
-.source-paper:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.source-paper .authors{color:var(--muted);font-size:.88rem;line-height:1.5;margin-bottom:.55rem;text-wrap:pretty}
-.publine{align-items:center;gap:.35rem;flex-wrap:wrap;font-size:.8rem;margin-top:auto;color:var(--soft);line-height:1.3}
-.read-source{background:#293e49;color:#f8fcff;font-size:.8rem;padding:.55rem .78rem;white-space:nowrap;transition:background-color .23s}
-.read-source span{margin-left:.4rem}
-.source-paper:hover .read-source,[data-theme=dark] .read-source{background:var(--accent);color:var(--bg)}
-[data-theme=dark] .source-paper:hover .read-source{background:var(--ink)}
-.perspective{padding:calc(var(--pad) * 1.23) var(--pad) calc(var(--pad) * 1.36)}
-.perspective h4{font:400 clamp(2rem,2.78vw,2.76rem)/1.08 Instrument,Georgia,serif;letter-spacing:-.024em;margin:0 0 1rem;text-wrap:balance}
-.perspective p{color:var(--soft);line-height:1.64;text-wrap:pretty;font-size:clamp(.99rem,1.16vw,1.07rem)}
+.reading{--pad:clamp(1.25rem,1.93vw,1.85rem);display:grid;grid-template-rows:auto 1fr;border:1px solid color-mix(in srgb,var(--rule) 70%,transparent);background:var(--note);container-type:inline-size}
+.source-paper{display:block;position:relative;background:linear-gradient(white 78%,#f3f4f4);aspect-ratio:1.81;width:100%;border-bottom:1px solid #dce1e4}
+.paper-preview{position:absolute;top:4%;left:3.75%;width:92.5%;height:auto}
+.reading:nth-child(2) .paper-preview{width:89%;left:5.5%}
+.reading:nth-child(3) .paper-preview{top:6.4%}
+.read-source{position:absolute;bottom:5%;right:4%;display:flex;align-items:center;gap:.44em;background:#314849;color:white;font-weight:500;letter-spacing:.065em;text-transform:uppercase;font-size:clamp(.55rem,2.45cqw,.76rem);line-height:1.2;padding:.73em 1.05em;white-space:nowrap;transition:background-color .22s}
+.read-source span{font-size:1.3em;line-height:.9}
+.source-paper:hover .read-source,.source-paper:focus-visible .read-source{background:#152734}
+.perspective{padding:var(--pad) var(--pad) calc(var(--pad) * 1.36)}
+.reading-meta{font-size:clamp(.64rem,.79vw,.73rem);font-weight:540;letter-spacing:.09em;line-height:1.5;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(1.15rem,1.9vw,1.85rem)}
+.reading-pdf{float:right;color:var(--accent);text-decoration:underline;text-underline-offset:.26em}
+.perspective h3{font:400 clamp(1.9rem,2.7vw,2.65rem)/1.08 Instrument,Georgia,serif;letter-spacing:-.019em;margin:0 0 1.1rem;text-wrap:balance}
+.perspective p{color:var(--soft);line-height:1.65;text-wrap:pretty;font-size:clamp(.99rem,1.16vw,1.07rem)}
 /* Author bibliography, using the publication year as the left margin. */
 #publications{--night:#142832;--cream:#f6f5ed;--gold:#f2cf85;--body:#bccacf;--line:#41555d;--accent:var(--gold);background:var(--night);color:var(--cream)}
 #publications :focus-visible{outline-color:var(--gold)}
@@ -348,12 +353,15 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
  .work{grid-template-columns:14% minmax(0,1fr)}
  .year{font-size:.78rem}
  .reading{--pad:1.1rem}
- .read-source{padding:.56rem .64rem}
+ .read-source{font-size:.53rem}
 }
 @media(min-width:736px) and (max-width:980px){
  .reading-grid{grid-template-columns:minmax(0,1fr);gap:1.25rem}
- .reading{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-row:auto;--pad:1.65rem}
- .source-paper{border-bottom:0;border-right:1px solid var(--fine)}
+ .reading{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;--pad:1.45rem}
+ .reading-meta{margin-bottom:.9rem}
+ .read-source{font-size:clamp(.53rem,1.24cqw,.69rem)}
+ .source-paper{border-bottom:0;border-right:1px solid var(--fine);min-width:0;aspect-ratio:auto;background:white;display:flex;align-items:center;padding:1.05rem 0 3.1rem}
+ .reading .source-paper .paper-preview{position:static;margin:auto;width:92.5%}
  .perspective{align-self:center}
  .work{grid-template-columns:16% minmax(0,1fr)}
  .work-body{padding-right:2.5rem}
@@ -370,8 +378,8 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
  .reading-grid{grid-template-columns:minmax(0,1fr);gap:1.6rem}
  .reading{--pad:clamp(1.22rem,5.7vw,1.9rem);grid-template-rows:auto auto;grid-row:auto}
  .perspective{padding-block:var(--pad)}
- .perspective h4{margin-bottom:.6rem}
- .publine{flex-wrap:wrap;gap:.65rem}
+ .perspective h3{margin-bottom:.85rem}
+ .read-source{font-size:clamp(.53rem,2.45cqw,.78rem)}
  .work{grid-template-columns:1fr;gap:1rem;padding-block:1.95rem}
  .work-body{padding:0}
  .year{margin:0;font-size:.82rem}
