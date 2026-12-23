@@ -12,13 +12,13 @@
     <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=5">
     <link rel="preload" href="assets/fonts/display.woff" as="font" type="font/woff" crossorigin>
     <link rel="preload" href="assets/fonts/slant.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="styles/portfolio.css?v=10">
+    <link rel="stylesheet" href="styles/portfolio.css?v=11">
     <meta property="og:title" content="Haixi Zhao · De Novo Protein Design">
     <meta property="og:description" content="Incoming PhD Student at HKUMed · De novo protein design">
     <meta property="og:image" content="https://zhaohaixi2005-a11y.github.io/assets/mosaic/final.png">
     <meta name="theme-color" content="#ffffff">
     <script defer src="scripts/main.js?v=20261223c"></script>
-    <script defer src="scripts/portfolio.js?v=4"></script>
+    <script defer src="scripts/portfolio.js?v=5"></script>
   <link rel="stylesheet" href="styles/film.css?v=3">
     <script defer src="scripts/film.js?v=2"></script>
   </head>
@@ -137,33 +137,33 @@
     <div class="reading-grid">
      <article class="reading">
       <a class="source-paper" href="https://www.nature.com/articles/s41586-023-06415-8" target="_blank" rel="noopener noreferrer" title="De novo design of protein structure and function with RFdiffusion">
-       <img class="paper-preview" src="assets/reading/rfdiffusion.webp?v=7" alt="De novo design of protein structure and function with RFdiffusion" width="1223" height="716" loading="lazy">
+       <img class="paper-preview" src="assets/reading/rfdiffusion-pdf.webp" alt="De novo design of protein structure and function with RFdiffusion" width="1632" height="610" loading="lazy">
        <span class="read-source">View source paper <span aria-hidden="true">→</span></span>
       </a>
       <div class="perspective">
-       <div class="reading-meta">Field literature · Nature 2023</div>
+       <div class="reading-meta"><span class="reading-journal nature" translate="no">Nature</span> <time>2023</time><a class="reading-pdf" href="https://www.nature.com/articles/s41586-023-06415-8.pdf" aria-label="Open the published PDF of Joseph Watson and colleagues’ paper" target="_blank" rel="noopener noreferrer">PDF ↗</a></div>
        <h3>Generative design</h3>
        <p>What drew me to RFdiffusion was the freedom to start with a small functional motif and let the model design the rest of the protein.</p>
       </div>
      </article>
      <article class="reading">
       <a class="source-paper" href="https://www.science.org/doi/10.1126/science.adn3780" target="_blank" rel="noopener noreferrer" title="Binding and sensing diverse small molecules using shape-complementary pseudocycles">
-       <img class="paper-preview" src="assets/reading/pseudocycles.webp" alt="Binding and sensing diverse small molecules using shape-complementary pseudocycles" width="1060" height="471" loading="lazy">
+       <img class="paper-preview" src="assets/reading/pseudocycles-pdf.webp" alt="Binding and sensing diverse small molecules using shape-complementary pseudocycles" width="1400" height="735" loading="lazy">
        <span class="read-source">View source paper <span aria-hidden="true">→</span></span>
       </a>
       <div class="perspective">
-       <div class="reading-meta">Field literature · Science 2024 <a class="reading-pdf" href="https://www.ipd.uw.edu/publication-pdfs/328/9f7c553633079b2a1e5ad735450b459a/science.adn3780.pdf" aria-label="Open the published PDF of Linna An and colleagues’ paper" target="_blank" rel="noopener noreferrer">PDF ↗</a></div>
+       <div class="reading-meta"><span class="reading-journal science" translate="no">Science</span> <time>2024</time> <a class="reading-pdf" href="https://www.ipd.uw.edu/publication-pdfs/328/9f7c553633079b2a1e5ad735450b459a/science.adn3780.pdf" aria-label="Open the published PDF of Linna An and colleagues’ paper" target="_blank" rel="noopener noreferrer">PDF ↗</a></div>
        <h3>Pseudocyclic binders</h3>
        <p>Linna An and colleagues shaped nearly closed rings of protein repeats around small molecules. Could a similar pocket recognize a molecule attached to a peptide?</p>
       </div>
      </article>
      <article class="reading">
       <a class="source-paper" href="https://www.science.org/doi/10.1126/science.aau3775" target="_blank" rel="noopener noreferrer" title="De novo design of self-assembling helical protein filaments">
-       <img class="paper-preview" src="assets/reading/helical-filaments.webp" alt="De novo design of self-assembling helical protein filaments" width="1212" height="596" loading="lazy">
+       <img class="paper-preview" src="assets/reading/helical-filaments-pdf.webp" alt="De novo design of self-assembling helical protein filaments" width="1400" height="674" loading="lazy">
        <span class="read-source">View source paper <span aria-hidden="true">→</span></span>
       </a>
       <div class="perspective">
-       <div class="reading-meta">Field literature · Science 2018 <a class="reading-pdf" href="https://www.ipd.uw.edu/publication-pdfs/38/8ac6a935246517c0400611f8c686e78a/science.aau3775.pdf" aria-label="Open the published PDF of Hao Shen and colleagues’ paper" target="_blank" rel="noopener noreferrer">PDF ↗</a></div>
+       <div class="reading-meta"><span class="reading-journal science" translate="no">Science</span> <time>2018</time> <a class="reading-pdf" href="https://www.ipd.uw.edu/publication-pdfs/38/8ac6a935246517c0400611f8c686e78a/science.aau3775.pdf" aria-label="Open the published PDF of Hao Shen and colleagues’ paper" target="_blank" rel="noopener noreferrer">PDF ↗</a></div>
        <h3>Helical filaments</h3>
        <p>Hao Shen and colleagues designed helical protein filaments of different diameters. What determines whether an assembly closes into a ring or keeps growing?</p>
       </div>
@@ -332,15 +332,47 @@
      </ul>
     </section>
    </section>
-   <section id="beyond-the-lab" aria-labelledby="beyond-title">
-    <div class="wrap section beyond-inner">
-     <div class="beyond-copy">
-      <p lang="zh-Hans" class="beyond-cn">科研之外的我</p>
-      <h2 id="beyond-title">Beyond <em>the lab</em></h2>
-      <p class="beyond-note">In my free time, I enjoy travelling, listening to music and reading.</p>
+   <section class="wrap" id="beyond-the-lab" aria-labelledby="beyond-title">
+    <h2 id="beyond-title">
+     <button class="beyond-entry" type="button" aria-haspopup="dialog" aria-controls="hobby-book" commandfor="hobby-book" command="show-modal">
+      <img src="assets/beyond-the-lab.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+      <span class="entry-text"><span lang="zh-Hans" class="beyond-cn">科研之外的我</span>
+       <span translate="no">Beyond <em>the lab</em></span>
+      </span>
+      <svg class="entry-arrow" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+     </button>
+    </h2>
+    <dialog id="hobby-book" aria-labelledby="hobby-name">
+     <header>
+      <h2 id="hobby-name">Beyond <em>the lab</em></h2>
+      <form method="dialog">
+       <button class="icon" aria-label="Close" type="submit"><svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button>
+      </form>
+     </header>
+     <div class="hobby-tabs" role="tablist" aria-label="My interests">
+      <button type="button" role="tab" id="travel-tab" aria-controls="travel-view" aria-selected="true" autofocus>
+       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="14" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M7 8v12m10-12v12"/></svg>
+       Travel
+      </button>
+      <button type="button" role="tab" id="music-tab" aria-controls="music-view" aria-selected="false" tabindex="-1">
+       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4a9 9 0 0 1 18 0v4"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></svg>
+       Music
+      </button>
+      <button type="button" role="tab" id="reading-tab" aria-controls="reading-view" aria-selected="false" tabindex="-1">
+       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>
+       Reading
+      </button>
      </div>
-     <img src="assets/beyond-the-lab.webp" width="1672" height="941" loading="lazy" decoding="async" alt="An illustration of a book and headphones beside a train window overlooking a mountain lake at sunset.">
-    </div>
+     <section id="travel-view" role="tabpanel" aria-labelledby="travel-tab">
+      <div class="postcard" role="img" aria-label="Illustration of a train winding around an alpine lake in the morning light, with a camera on the windowsill."></div>
+     </section>
+     <section id="music-view" role="tabpanel" aria-labelledby="music-tab" hidden>
+      <div class="postcard" role="img" aria-label="Illustration of headphones and a cassette player by the lake at sunset."></div>
+     </section>
+     <section id="reading-view" role="tabpanel" aria-labelledby="reading-tab" hidden>
+      <div class="postcard" role="img" aria-label="Illustration of an open book, a reading lamp and a cup of tea by the window at night."></div>
+     </section>
+    </dialog>
    </section>
    <section id="contact"><div class="wrap contactinner">
      <div><h2>Get in <em>touch</em></h2><a class="address" href="mailto:zhaohaixi2005@gmail.com">zhaohaixi2005@gmail.com</a></div>

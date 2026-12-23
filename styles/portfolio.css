@@ -287,14 +287,17 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 /* Keep the native article screenshots intact, even when one author list is longer. */
 @media(min-width:981px){.reading{container-type:normal;grid-row:span 2;grid-template-rows:subgrid}}
 .source-paper{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.4rem;padding:2.5% 3.75% 3%;background:linear-gradient(white 78%,#f3f4f4);border-bottom:1px solid #dce1e4}
-.paper-preview{width:100%;height:auto;flex:none}
-.reading:has(.reading-pdf) .paper-preview{margin-block:auto;width:97%}
+.paper-preview{width:100%;height:auto;flex:none;margin-bottom:auto}
 .read-source{align-self:flex-end;display:flex;align-items:center;gap:.44em;background:#314849;color:white;font-weight:500;letter-spacing:.065em;text-transform:uppercase;font-size:clamp(.55rem,.705vw,.66rem);line-height:1.2;padding:.73em 1.05em;white-space:nowrap;transition:background-color .22s}
 .read-source span{font-size:1.3em;line-height:.9}
 .source-paper:hover .read-source,.source-paper:focus-visible .read-source{background:#152734}
 .perspective{padding:var(--pad) var(--pad) calc(var(--pad) * 1.36)}
-.reading-meta{font-size:clamp(.64rem,.79vw,.73rem);font-weight:540;letter-spacing:.09em;line-height:1.5;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(1.15rem,1.9vw,1.85rem)}
-.reading-pdf{float:right;color:var(--accent);text-decoration:underline;text-underline-offset:.26em}
+.reading-meta{display:flex;align-items:center;gap:.7rem;font-size:.89rem;font-weight:500;letter-spacing:.03em;line-height:1.2;color:var(--muted);margin-bottom:clamp(1rem,1.55vw,1.4rem)}
+.reading-meta .reading-journal{font:700 clamp(1.5rem,1.96vw,1.88rem)/1 Georgia,"Times New Roman",serif;letter-spacing:-.062em;color:var(--ink)}
+.reading-meta .science{color:#bc1627}
+[data-theme=dark] .reading-meta .science{color:#ff9197}
+.reading-pdf{margin-left:auto;white-space:nowrap;padding:.4rem 0 .4rem .5rem;font-size:.78rem;letter-spacing:.055em;color:var(--accent);text-decoration:underline;text-underline-offset:.26em}
+.reading-pdf:hover{color:var(--ink)}
 .perspective h3{font:400 clamp(1.9rem,2.7vw,2.65rem)/1.08 Instrument,Georgia,serif;letter-spacing:-.019em;margin:0 0 1.1rem;text-wrap:balance}
 .perspective p{color:var(--soft);line-height:1.65;text-wrap:pretty;font-size:clamp(.99rem,1.16vw,1.07rem)}
 /* Author bibliography, using the publication year as the left margin. */
@@ -365,18 +368,51 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 }
 @media(max-width:360px){.prizes{column-gap:.8rem}.prize{font-size:.86rem}}
 /* Personal interests */
-#beyond-the-lab{background:#fbf8f6;border-block:1px solid var(--fine)}
-[data-theme=dark] #beyond-the-lab{background:#191d32}
-.beyond-inner{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6%;align-items:center}
-.beyond-cn{display:flex;align-items:center;gap:.85rem;font:500 1rem/1.5 "Songti SC","Noto Serif CJK SC","SimSun",serif;letter-spacing:.24em;color:var(--accent);margin-bottom:1.4rem}
-.beyond-cn::before{content:"";width:2.2rem;height:1px;background:currentColor}
-.beyond-note{margin-top:1.3rem;font:400 clamp(1.28rem,1.87vw,1.68rem)/1.5 Georgia,"Times New Roman",serif;max-width:31ch;color:var(--soft);text-wrap:pretty}
-.beyond-inner img{display:block;width:100%;height:auto;border-radius:15px}
-@media(max-width:735px){
- .beyond-inner{grid-template-columns:1fr;gap:1.8rem}
- .beyond-cn{margin-bottom:.9rem;font-size:.93rem}
- .beyond-note{margin-top:.9rem;max-width:42ch}
- .beyond-inner img{border-radius:10px}
+#beyond-the-lab{padding-bottom:clamp(3rem,5.4vw,5.5rem)}
+#beyond-title{display:flex;justify-content:center}
+.beyond-entry{display:flex;align-items:center;gap:clamp(.85rem,2vw,1.8rem);width:min(100%,33rem);padding:.55rem 1.7rem .55rem .55rem;border:1px solid var(--fine);border-radius:1.1rem;text-align:start;background:linear-gradient(110deg,var(--plate),color-mix(in srgb,var(--gold) 7%,var(--bg)));color:var(--ink)}
+.beyond-entry img{width:28%;aspect-ratio:1.52;object-fit:cover;border-radius:.68rem}
+.entry-text{display:grid;gap:.32rem;font:400 clamp(1.5rem,5.9vw,2.25rem)/1.15 Instrument,Georgia,serif;letter-spacing:-.02em}
+.beyond-cn{font:500 .83rem/1.5 "Songti SC","Noto Serif CJK SC","SimSun",serif;letter-spacing:.2em;color:var(--accent)}
+.entry-arrow{color:var(--accent);margin-left:auto;flex:none;transition:transform .2s}
+.beyond-entry:is(:hover,:focus-visible){border-color:var(--accent)}
+.beyond-entry:is(:hover,:focus-visible) .entry-arrow{transform:translateX(.24rem)}
+html:has(#hobby-book[open]){overflow:hidden}
+#hobby-book{width:min(90vw,52rem);max-width:100%;max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;--gutter:clamp(1rem,2.5vw,1.85rem);padding:0;border:0;border-radius:1.1rem;box-shadow:0 24px 90px #10142540;background:var(--bg);color:var(--ink)}
+#hobby-book::backdrop{background:rgb(13 18 36 / 58%);backdrop-filter:blur(6px)}
+#hobby-book header{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:var(--gutter) calc(var(--gutter) - 6px) .75rem var(--gutter)}
+#hobby-name{font-size:clamp(2rem,4vw,3.15rem)}
+#hobby-book form{margin:0}
+#hobby-book .icon{background:var(--plate);color:var(--soft)}
+#hobby-book .icon:hover{color:var(--accent)}
+.hobby-tabs{display:flex;align-items:center;gap:clamp(1.2rem,3vw,2.2rem);padding:0 var(--gutter);margin-bottom:1rem}
+.hobby-tabs button{display:flex;align-items:center;justify-content:center;gap:.42em;min-height:44px;font-size:1.02rem;line-height:1.25;font-weight:510;color:var(--muted);border-bottom:2px solid transparent;outline-offset:2px}
+.hobby-tabs svg{width:1.2em;height:1.2em;stroke-width:1.65;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.hobby-tabs [aria-selected=true]{color:var(--accent);border-color:currentColor}
+.hobby-tabs button:hover{color:var(--ink)}
+.postcard{aspect-ratio:2.02;background:var(--plate) url('../assets/interests.webp') center .2%/100% auto no-repeat;touch-action:pan-y pinch-zoom}
+#music-view .postcard{background-position:center 50%}
+#reading-view .postcard{background-position:center 99.8%}
+@media(max-width:560px){
+ .beyond-entry{padding:.41rem 1rem .41rem .41rem;gap:.82rem;border-radius:.95rem}
+ .beyond-entry img{aspect-ratio:1.19;width:27%}
+ .beyond-cn{font-size:.7rem;letter-spacing:.15em}
+ .entry-text{gap:.23rem;font-size:clamp(1.41rem,6.85vw,2rem)}
+ .entry-arrow{width:20px}
+ .hobby-tabs{justify-content:space-between;gap:.4rem;margin-bottom:.72rem}
+ .hobby-tabs button{font-size:clamp(.79rem,3.9vw,1.02rem);gap:.3em}
+ #hobby-book{width:94vw}
+ #hobby-book header{padding-bottom:.4rem}
+}
+@media(max-height:580px) and (min-aspect-ratio:4/3){
+ #hobby-book{width:min(90vw,130vh)}
+ #hobby-book header{padding-block:.55rem .1rem}
+ #hobby-name{font-size:1.9rem}
+ .hobby-tabs{margin-bottom:.45rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ #hobby-book[open],#hobby-book [role=tabpanel]:not([hidden]){animation:hobby-enter .22s ease-out}
+ @keyframes hobby-enter{from{opacity:0;transform:translateY(4px)}}
 }
 @media(min-width:956px) and (max-width:1150px){.navlinks{gap:1rem;margin-inline-end:.4rem}}
 

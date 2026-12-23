@@ -59,4 +59,64 @@
   document.addEventListener('keydown', e=>{
     if(e.key==='Escape' && nav.classList.contains('open')){setMenu(false);menu.focus();}
   });
+
+  // The navigation link and the illustrated button open the same album.
+  const album = $('#hobby-book');
+  const navEntry = $('a[href="#beyond-the-lab"]',nav);
+  const albumEntry = $('.beyond-entry');
+  if (album && album.showModal) {
+    const tabs = Array.from(album.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    let current = 0, trigger;
+    const select = (index, focus = true) => {
+      current = (index + tabs.length) % tabs.length;
+      tabs.forEach((tab,i) => {
+        tab.setAttribute('aria-selected', String(i === current));
+        tab.tabIndex = i === current ? 0 : -1;
+        panels[i].hidden = i !== current;
+      });
+      if (focus) tabs[current].focus({preventScroll: true});
+    };
+    navEntry.setAttribute('aria-haspopup','dialog');
+    navEntry.setAttribute('aria-controls',album.id);
+    for (const item of [albumEntry,navEntry]) {
+      item.addEventListener('click',event => {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        event.preventDefault();
+        trigger = item;
+        if (nav.classList.contains('open')) {
+          setMenu(false);
+          trigger = menu;
+        }
+        select(0,false);
+        album.showModal();
+        tabs[0].focus({preventScroll: true});
+      });
+    }
+    album.addEventListener('close',() => trigger?.focus({preventScroll:true}));
+    album.addEventListener('click',event => {
+      if (event.target !== album) return;
+      const b = album.getBoundingClientRect();
+      if (event.clientX < b.left || event.clientX > b.right ||
+          event.clientY < b.top || event.clientY > b.bottom) album.close();
+    });
+    tabs.forEach((tab,i) => tab.addEventListener('click',() => select(i)));
+    $('.hobby-tabs',album).addEventListener('keydown',event => {
+      const next = { ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: tabs.length - 1 };
+      if (!Object.hasOwn(next,event.key)) return;
+      event.preventDefault();
+      select(next[event.key]);
+    });
+    let origin;
+    album.addEventListener('pointerdown',event => {
+      origin = event.isPrimary && event.target.closest('.postcard') ? event : null;
+    });
+    album.addEventListener('pointercancel',() => { origin = null; });
+    album.addEventListener('pointerup',event => {
+      if (!origin || origin.pointerId !== event.pointerId) return;
+      const x = event.clientX - origin.clientX, y = event.clientY - origin.clientY;
+      origin = null;
+      if (Math.abs(x) > Math.max(36, 1.5 * Math.abs(y))) select(current - Math.sign(x));
+    });
+  }
 })();
