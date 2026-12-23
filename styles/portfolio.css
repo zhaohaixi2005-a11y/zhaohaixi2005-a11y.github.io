@@ -210,11 +210,20 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
 
 /* Keep the two undergraduate institutions together and the PhD affiliation separate. */
 .campuses{border-block:1px solid var(--fine)}
-.affiliation,.dual-degree{display:grid;align-items:center}
+.affiliation,.dual-degree,.degree-group{display:grid;align-items:center}
+.degree-group{width:100%;min-width:0;align-self:stretch;grid-template-rows:auto 1fr;grid-template-columns:100%;justify-items:center;row-gap:clamp(1rem,1.65vw,1.45rem)}
+.degree-label{font-size:clamp(.88rem,1.24vw,1.08rem);font-weight:570;line-height:1.25;text-align:center;letter-spacing:.006em;color:var(--accent)}
+.degree-label span{color:var(--muted);font-size:.85em;font-weight:430;white-space:nowrap}
+.degree-label span::before{content:"·";padding-inline:.42em .58em}
+@media(max-width:1100px){
+ .degree-label span{display:block;margin-top:.22rem}
+ .degree-label span::before{content:none}
+}
+.dual-degree,.hku{width:100%}
 .affiliation{grid-template-columns:minmax(0,1.78fr) 1px minmax(0,1fr);gap:5.6%;max-width:1180px;padding-block:clamp(1.6rem,2.9vw,2.75rem)}
 .dual-degree{grid-template-columns:minmax(0,1.34fr) auto minmax(0,1fr);gap:6.6%}
 .dual-degree span{font-size:clamp(1.2rem,2vw,1.75rem);font-weight:400;line-height:1;color:var(--muted)}
-.school-divider{background:var(--fine);height:clamp(2.9rem,5.2vw,4.7rem)}
+.school-divider{background:var(--fine);height:82%}
 .school{min-width:0}
 .brand img{aspect-ratio:72/65;height:auto}
 @media(min-width:961px) and (max-height:850px){
@@ -223,6 +232,7 @@ summary::-webkit-details-marker{display:none}summary:before{content:"+";font:400
  .affiliation{padding-block:1.65rem}
 }
 @media(max-width:735px){
+ .degree-group{row-gap:.8rem}
  .affiliation{grid-template-columns:100%;justify-items:center;gap:1.2rem;padding-block:1.65rem}
  .dual-degree{width:min(100%,28rem);gap:4.1%}
  .school-divider{height:1px;width:min(68%,18rem)}
@@ -386,33 +396,26 @@ html:has(#hobby-book[open]){overflow:hidden}
 #hobby-book .icon{background:var(--plate);color:var(--soft)}
 #hobby-book .icon:hover{color:var(--accent)}
 .hobby-tabs{display:flex;align-items:center;gap:clamp(1.2rem,3vw,2.2rem);padding:0 var(--gutter);margin-bottom:1rem}
-.hobby-tabs button{display:flex;align-items:center;justify-content:center;gap:.42em;min-height:44px;font-size:1.02rem;line-height:1.25;font-weight:510;color:var(--muted);border-bottom:2px solid transparent;outline-offset:2px}
+.hobby-tabs [role=tab]{display:flex;align-items:center;justify-content:center;gap:.42em;min-height:44px;font-size:1.02rem;line-height:1.25;font-weight:510;color:var(--muted);border-bottom:2px solid transparent;outline-offset:2px}
 .hobby-tabs svg{width:1.2em;height:1.2em;stroke-width:1.65;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .hobby-tabs [aria-selected=true]{color:var(--accent);border-color:currentColor}
-.hobby-tabs button:hover{color:var(--ink)}
+.hobby-tabs [role=tab]:hover{color:var(--ink)}
 .postcard{aspect-ratio:2.02;background:var(--plate) url('../assets/interests.webp') center .2%/100% auto no-repeat;touch-action:pan-y pinch-zoom}
 #music-view .postcard{background-position:center 50%}
 #reading-view .postcard{background-position:center 99.8%}
-.travel-note{padding:1.25rem var(--gutter) var(--gutter)}
-.travel-note h3{display:flex;gap:.45rem;align-items:center;font:540 .9rem/1.35 DM,Arial,sans-serif;color:var(--accent);letter-spacing:0}
-.travel-note ul{display:flex;flex-wrap:wrap;align-items:baseline;gap:.24rem 1.4em;margin:.64rem 0 0;padding:0;list-style:none;font:400 clamp(1.05rem,2.23vw,1.24rem)/1.5 Georgia,serif}
-.travel-note li{position:relative}
-.travel-note li+li::before{content:"";position:absolute;top:.72em;left:-.79em;width:.17em;height:.17em;border-radius:50%;background:var(--accent)}
-@media(min-width:561px){
- .travel-note ul{overflow:hidden}
-}
+.open-atlas,.open-atlas .postcard{display:block}
+.open-atlas:focus-visible{outline-offset:-4px}
+.travel-note{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem var(--gutter);font-size:clamp(1.05rem,2vw,1.25rem);font-weight:540;color:var(--accent)}
+.travel-note svg{flex:none;transition:transform .2s}
+.open-atlas:hover svg{transform:translateX(4px)}
 @media(max-width:560px){
- .travel-note ul{gap:.28rem 1.2em;font-size:1.03rem;overflow:hidden}
- .travel-note li+li::before{left:-.69em}
- .travel-note h3{font-size:.84rem}
- .travel-note{padding-top:1rem}
  .beyond-entry{padding:.41rem 1rem .41rem .41rem;gap:.82rem;border-radius:.95rem}
  .beyond-entry img{aspect-ratio:1.19;width:27%}
  .beyond-cn{font-size:.7rem;letter-spacing:.15em}
  .entry-text{gap:.23rem;font-size:clamp(1.41rem,6.85vw,2rem)}
  .entry-arrow{width:20px}
  .hobby-tabs{justify-content:space-between;gap:.4rem;margin-bottom:.72rem}
- .hobby-tabs button{font-size:clamp(.79rem,3.9vw,1.02rem);gap:.3em}
+ .hobby-tabs [role=tab]{font-size:clamp(.79rem,3.9vw,1.02rem);gap:.3em}
  #hobby-book{width:94vw}
  #hobby-book header{padding-bottom:.4rem}
 }
@@ -427,13 +430,9 @@ html:has(#hobby-book[open]){overflow:hidden}
  #hobby-book header{position:absolute;inset:0 .3rem auto auto;padding:0}
  #hobby-name{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  .hobby-tabs{justify-content:start;gap:1.7rem;margin:0 3rem 0 0;padding:0 1rem}
- .hobby-tabs button{font-size:.91rem}
- #travel-view{display:grid;grid-template-columns:minmax(0,1fr) 11.75rem;align-items:center}
- .travel-note{padding:.55rem .9rem}
- .travel-note h3{align-items:start;font-size:.8rem;gap:.25rem}
- .travel-note svg{flex:none}
- .travel-note ul{display:grid;gap:.18rem;font-size:.96rem;line-height:1.3}
- .travel-note li::before{display:none}
+ .hobby-tabs [role=tab]{font-size:.91rem}
+ .open-atlas{display:grid;grid-template-columns:minmax(0,1fr) 10rem;align-items:center}
+ .travel-note{padding:1rem;gap:.35rem;line-height:1.32}
  #music-view,#reading-view{max-width:calc((92dvh - 44px)*2);margin-inline:auto}
 }
 @media(min-width:956px) and (max-width:1150px){.navlinks{gap:1rem;margin-inline-end:.4rem}}
@@ -505,3 +504,11 @@ html:has(#hobby-book[open]){overflow:hidden}
 .extra-actions .journal::details-content{flex:1 0 100%;min-width:0}
 .extra-actions .journal:not([open])::details-content{display:none}
 .extra-actions .journal[open]::details-content{margin-top:.45rem}
+
+@media(max-width:735px){
+ .bio-copy{display:contents}
+ .bio-copy h2{grid-row:1;text-align:center}
+ .bioinner{gap:1.4rem}
+ .bio-copy p{margin:0}
+ .portrait{margin-block:.3rem .8rem}
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel · Haixi Zhao</title>
+    <script>(function(){var theme="light";try{var saved=localStorage.getItem("haixi-theme");if(saved==="dark")theme="dark";}catch(e){}document.documentElement.dataset.theme=theme;})();</script>
+    <link rel="icon" type="image/svg+xml" href="../assets/mark.svg?v=5">
+    <link rel="preload" href="../assets/fonts/display.woff" as="font" type="font/woff" crossorigin>
+    <link rel="preload" href="../assets/fonts/slant.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="../styles/portfolio.css?v=13">
+    <link rel="stylesheet" href="../styles/travel.css?v=1">
+    <script defer src="../scripts/main.js?v=20261223c"></script>
+    <script defer src="../scripts/travel.js?v=1"></script>
+  </head>
+  <body>
+    <header class="topbar"><div class="wrap bar">
+      <a class="brand" href="../" aria-label="Haixi Zhao homepage"><img src="../assets/mark.svg?v=5" alt="" width="42" height="42"><span>Haixi Zhao</span></a>
+      <div class="toptools">
+        <a href="../#beyond-the-lab" class="return"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Beyond the Lab</a>
+        <button class="icon theme" data-theme-toggle aria-label="Switch to dark theme"><span class="night"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.85 14.1A9 9 0 0 1 9.9 3.15 9.05 9.05 0 1 0 20.85 14.1Z"/></svg></span><span class="day"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span></button>
+      </div>
+    </div></header>
+    <main class="wrap">
+      <div class="atlas-head">
+        <div>
+          <h1>Places I’ve <em>been</em></h1>
+          <p>Choose a place to open its photo album.</p>
+        </div>
+        <nav aria-label="Map view" class="views">
+          <a href="#world" aria-current="true">World</a>
+          <a href="#europe">Europe</a>
+        </nav>
+      </div>
+      <div class="miniature">
+        <svg viewBox="0 0 1200 560" aria-label="World map showing five countries in Europe" role="img">
+          <use href="../assets/travel/maps.svg#world"/>
+          <circle cx="624" cy="125" r="47" class="detail-ring"/>
+        </svg>
+        <a href="#destinations">Europe <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure id="destinations" aria-label="Travel albums">
+        <div class="map">
+          <svg class="geography" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <use href="../assets/travel/maps.svg#world"/>
+          </svg>
+          <svg class="leaders" aria-hidden="true"></svg>
+          <nav class="places" aria-label="Open a destination"></nav>
+        </div>
+        <figcaption><span>Country</span><span>City</span></figcaption>
+        <noscript>Please enable JavaScript to open the travel albums.</noscript>
+      </figure>
+    </main>
+    <footer class="wrap credits">
+      <span>© <span id="year">2026</span> Haixi Zhao</span>
+      <span>Maps by <a href="https://www.naturalearthdata.com/">Natural Earth</a> · Cities via <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</span>
+    </footer>
+  </body>
+</html>

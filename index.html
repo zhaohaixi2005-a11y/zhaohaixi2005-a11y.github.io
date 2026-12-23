@@ -12,13 +12,13 @@
     <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=5">
     <link rel="preload" href="assets/fonts/display.woff" as="font" type="font/woff" crossorigin>
     <link rel="preload" href="assets/fonts/slant.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="styles/portfolio.css?v=12">
+    <link rel="stylesheet" href="styles/portfolio.css?v=13">
     <meta property="og:title" content="Haixi Zhao · De Novo Protein Design">
     <meta property="og:description" content="Incoming PhD Student at HKUMed · De novo protein design">
     <meta property="og:image" content="https://zhaohaixi2005-a11y.github.io/assets/mosaic/final.png">
     <meta name="theme-color" content="#ffffff">
     <script defer src="scripts/main.js?v=20261223c"></script>
-    <script defer src="scripts/portfolio.js?v=5"></script>
+    <script defer src="scripts/portfolio.js?v=6"></script>
   <link rel="stylesheet" href="styles/film.css?v=3">
     <script defer src="scripts/film.js?v=2"></script>
   </head>
@@ -37,7 +37,7 @@
   <a href="#research" class="skip">Skip to research</a>
   <header class="topbar"><div class="wrap bar">
     <a class="brand" href="#home" aria-label="Haixi Zhao homepage"><img src="assets/mark.svg?v=5" alt="" width="42" height="42"><span>Haixi Zhao</span></a>
-    <nav id="navigation" class="navlinks" aria-label="Main navigation"><a href="#research">Research</a><a href="#literature">Reading</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#competitions">Awards</a><a href="#beyond-the-lab">Beyond the Lab</a><a href="#contact">Contact</a></nav>
+    <nav id="navigation" class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#literature">Reading</a><a href="#publications">Publications</a><a href="#competitions">Awards</a><a href="#beyond-the-lab">Beyond the Lab</a><a href="#contact">Contact</a></nav>
     <div class="toptools"><button class="icon theme" data-theme-toggle aria-label="Switch to dark theme"><span class="night"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.85 14.1A9 9 0 0 1 9.9 3.15 9.05 9.05 0 1 0 20.85 14.1Z"/></svg></span><span class="day"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span></button>
     
     <button id="menubtn" aria-expanded="false" aria-controls="navigation" class="icon" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
@@ -63,20 +63,56 @@
     <p class="filmFallback" hidden>Video unavailable. <a href="projects/rfd3-symmetric-assemblies.html">View the Mosaic project</a></p>
    </figure>
   </div></section>
+  <section class="bio" id="about" aria-labelledby="bio-title">
   <div class="campuses">
-    <div class="affiliation wrap" role="group" aria-label="Universities">
-      <div class="dual-degree" role="group" aria-label="Undergraduate dual degree">
+    <div class="affiliation wrap" role="group" aria-label="Education">
+      <div class="degree-group" role="group" aria-labelledby="bachelors">
+       <p id="bachelors" class="degree-label">Undergraduate dual degree <span>Expected June 2027</span></p>
+       <div class="dual-degree">
         <a class="school hust" href="https://english.hust.edu.cn/" target="_blank" rel="noopener" aria-label="Huazhong University of Science and Technology" title="Huazhong University of Science and Technology"><img class="daymark" src="assets/institutions/hust-lockup.png" width="1707" height="539" alt=""><img class="nightmark" src="assets/institutions/hust-white.png" width="400" height="94" alt=""></a>
         <span aria-hidden="true">×</span>
         <a class="school saclay" href="https://www.universite-paris-saclay.fr/en" target="_blank" rel="noopener" aria-label="Université Paris-Saclay" title="Université Paris-Saclay"><img class="daymark" src="assets/institutions/paris-saclay.svg" width="190" height="67" alt=""><img class="nightmark" src="assets/institutions/paris-saclay-white.svg" width="190" height="67" alt=""></a>
+       </div>
       </div>
       <div class="school-divider" aria-hidden="true"></div>
-      <a class="school hku" href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer" aria-label="The University of Hong Kong, incoming PhD student" title="The University of Hong Kong">
+      <div class="degree-group" role="group" aria-labelledby="phd">
+       <p id="phd" class="degree-label">PhD at HKUMed <span>Starting September 2027</span></p>
+       <a class="school hku" href="https://www.hku.hk/" target="_blank" rel="noopener noreferrer" aria-label="The University of Hong Kong, incoming PhD student" title="The University of Hong Kong">
         <img class="daymark" src="assets/institutions/hku.svg" width="560" height="109" alt="">
         <img class="nightmark" src="assets/institutions/hku-white.svg" width="560" height="108" alt="">
-      </a>
+       </a>
+      </div>
     </div>
   </div>
+  <div class="wrap bioinner">
+     <div class="portrait">
+      <button class="profile-flip-card" type="button" aria-pressed="false" aria-label="Show photograph of Haixi Zhao">
+       <span class="portraits" aria-hidden="true">
+        <img class="avatar" src="assets/avatar-cartoon-card.png" alt="" width="720" height="720" loading="lazy">
+        <img class="headshot" src="assets/haixi-zhao.jpg" width="1280" height="1648" loading="lazy" alt="">
+       </span>
+       <span class="flip-label" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none">
+         <path d="M3 11a9 9 0 0 1 15.5-5L21 9M21 4v5h-5M21 13a9 9 0 0 1-15.5 5L3 15m0 5v-5h5"/>
+        </svg><span class="to-photo">Show photo</span><span class="to-art">Show illustration</span>
+       </span>
+      </button>
+      <div class="identity">
+       <span class="portrait-name">Haixi Zhao</span>
+       <span class="phd-label">Incoming PhD Student at HKUMed</span>
+       <span class="supervisor">Supervisor · <a href="https://www.sbms.hku.hk/staff/hao-shen" rel="noopener noreferrer" target="_blank">Prof. Hao Shen</a></span>
+       <span>Undergraduate in Life Sciences</span>
+       <span><a href="https://english.hust.edu.cn/" target="_blank" rel="noopener noreferrer" title="Huazhong University of Science and Technology">HUST</a> <span aria-hidden="true">×</span> <a href="https://www.universite-paris-saclay.fr/en" target="_blank" rel="noopener noreferrer">Université Paris-Saclay</a></span>
+       <span>Sino-French dual degree · June 2027 (expected)</span>
+      </div>
+     </div>
+     <div class="bio-copy">
+      <h2 id="bio-title">About <em>me</em></h2>
+      <p>I love <em>de novo</em> protein design. What draws me in is the chance to imagine a protein that doesn’t exist yet, build it, and see how it behaves in the lab.</p>
+      <p>At Peking University, I’m exploring how a protein can recognize a modified lysine even when the surrounding sequence changes. At LMU Munich, I develop <a href="projects/rfd3-symmetric-assemblies.html">RFD3-Mosaic</a> to study how proteins fit together to form symmetric assemblies.</p>
+      <p>I’ll start my PhD in Prof. Hao Shen’s lab at <a href="https://www.med.hku.hk/en/" target="_blank" rel="noopener noreferrer">HKUMed</a> on <time datetime="2027-09-01">1 September 2027</time>.</p>
+     </div>
+   </div></section>
   <section class="wrap section research" id="research">
    <div class="sectionhead"><h2>Selected <em>research</em></h2>
     <div class="filters" role="group" aria-label="Filter research"><button data-filter="all" aria-pressed="true">All</button><button data-filter="structure" aria-pressed="false">Structure</button><button data-filter="function" aria-pressed="false">Function</button><button data-filter="biology" aria-pressed="false">Biology</button></div></div>
@@ -244,35 +280,6 @@
      <p class="publication-metrics-note">Journal metrics use the 2025 Impact Factor, 2026 JCR and 2026 XinRui biology rankings.</p>
     </div>
   </section>
-   <section class="bio" id="about"><div class="wrap bioinner">
-     <div class="portrait">
-      <button class="profile-flip-card" type="button" aria-pressed="false" aria-label="Show photograph of Haixi Zhao">
-       <span class="portraits" aria-hidden="true">
-        <img class="avatar" src="assets/avatar-cartoon-card.png" alt="" width="720" height="720" loading="lazy">
-        <img class="headshot" src="assets/haixi-zhao.jpg" width="1280" height="1648" loading="lazy" alt="">
-       </span>
-       <span class="flip-label" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none">
-         <path d="M3 11a9 9 0 0 1 15.5-5L21 9M21 4v5h-5M21 13a9 9 0 0 1-15.5 5L3 15m0 5v-5h5"/>
-        </svg><span class="to-photo">Show photo</span><span class="to-art">Show illustration</span>
-       </span>
-      </button>
-      <div class="identity">
-       <span class="portrait-name">Haixi Zhao</span>
-       <span class="phd-label">Incoming PhD Student at HKUMed</span>
-       <span class="supervisor">Supervisor · <a href="https://www.sbms.hku.hk/staff/hao-shen" rel="noopener noreferrer" target="_blank">Prof. Hao Shen</a></span>
-       <span>Undergraduate in Life Sciences</span>
-       <span><a href="https://english.hust.edu.cn/" target="_blank" rel="noopener noreferrer" title="Huazhong University of Science and Technology">HUST</a> <span aria-hidden="true">×</span> <a href="https://www.universite-paris-saclay.fr/en" target="_blank" rel="noopener noreferrer">Université Paris-Saclay</a></span>
-       <span>Sino-French dual degree · June 2027 (expected)</span>
-      </div>
-     </div>
-     <div class="bio-copy">
-      <h2>About <em>me</em></h2>
-      <p>I love <em>de novo</em> protein design. What draws me in is the chance to imagine a protein that doesn’t exist yet, build it, and see how it behaves in the lab.</p>
-      <p>At Peking University, I’m exploring how a protein can recognize a modified lysine even when the surrounding sequence changes. At LMU Munich, I develop <a href="projects/rfd3-symmetric-assemblies.html">RFD3-Mosaic</a> to study how proteins fit together to form symmetric assemblies.</p>
-      <p>I’ll join Prof. Hao Shen’s lab at <a href="https://www.med.hku.hk/en/" target="_blank" rel="noopener noreferrer">HKUMed</a> on <time datetime="2027-09-01">1 September 2027</time>.</p>
-     </div>
-   </div></section>
    <section class="wrap section" id="competitions" aria-labelledby="competitions-title">
     <h2 id="competitions-title">Team <em>competitions</em></h2>
     <a class="compete" href="projects/igem-triscale.html">
@@ -350,10 +357,10 @@
       </form>
      </header>
      <div class="hobby-tabs" role="tablist" aria-label="My interests">
-      <button type="button" role="tab" id="travel-tab" aria-controls="travel-view" aria-selected="true" autofocus>
+      <a href="travel/" role="tab" id="travel-tab" aria-controls="travel-view" aria-selected="true" autofocus>
        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="14" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M7 8v12m10-12v12"/></svg>
        Travel
-      </button>
+      </a>
       <button type="button" role="tab" id="music-tab" aria-controls="music-view" aria-selected="false" tabindex="-1">
        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4a9 9 0 0 1 18 0v4"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></svg>
        Music
@@ -364,17 +371,12 @@
       </button>
      </div>
      <section id="travel-view" role="tabpanel" aria-labelledby="travel-tab">
-      <div class="postcard" role="img" aria-label="Illustration of a train winding around an alpine lake in the morning light, with a camera on the windowsill."></div>
-      <div class="travel-note">
-       <h3 id="places"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>A few places I’ve visited in Europe</h3>
-       <ul aria-labelledby="places" role="list">
-        <li>Austria</li>
-        <li>France</li>
-        <li>Munich, Germany</li>
-        <li>Rome &amp; Venice, Italy</li>
-        <li>Switzerland</li>
-       </ul>
-      </div>
+      <a href="travel/" class="open-atlas">
+       <span class="postcard" aria-hidden="true"></span>
+       <span class="travel-note">Open my travel map
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+       </span>
+      </a>
      </section>
      <section id="music-view" role="tabpanel" aria-labelledby="music-tab" hidden>
       <div class="postcard" role="img" aria-label="Illustration of headphones and a cassette player by the lake at sunset."></div>

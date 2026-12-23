@@ -93,6 +93,8 @@
         tabs[0].focus({preventScroll: true});
       });
     }
+    // The map's return link opens the same panel as the illustrated entry.
+    if (location.hash === '#beyond-the-lab') albumEntry.click();
     album.addEventListener('close',() => trigger?.focus({preventScroll:true}));
     album.addEventListener('click',event => {
       if (event.target !== album) return;
@@ -107,8 +109,13 @@
       event.preventDefault();
       select(next[event.key]);
     });
-    let origin;
+    // Let a horizontal swipe switch illustrations without opening the map.
+    let origin, swiped = false;
+    $('.open-atlas',album).addEventListener('click',event => {
+      if (swiped && event.detail) event.preventDefault();
+    });
     album.addEventListener('pointerdown',event => {
+      swiped = false;
       origin = event.isPrimary && event.target.closest('.postcard') ? event : null;
     });
     album.addEventListener('pointercancel',() => { origin = null; });
@@ -116,7 +123,10 @@
       if (!origin || origin.pointerId !== event.pointerId) return;
       const x = event.clientX - origin.clientX, y = event.clientY - origin.clientY;
       origin = null;
-      if (Math.abs(x) > Math.max(36, 1.5 * Math.abs(y))) select(current - Math.sign(x));
+      if (Math.abs(x) > Math.max(36, 1.5 * Math.abs(y))) {
+        swiped = true;
+        select(current - Math.sign(x));
+      }
     });
   }
 })();
