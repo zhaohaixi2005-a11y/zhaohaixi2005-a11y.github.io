@@ -1,4 +1,4 @@
-@import url("./main.css?v=20261003k");
+@import url("./main.css?v=mosaic1");
 
 body {
   font-size: 16px;
@@ -617,3 +617,20 @@ body::after,
   max-width:100%;
   margin-bottom:4px;
 }
+
+/* A common reading theme for all eight project pages. */
+:root{--bg:white;--paper:white;--ink:#181d32;--muted:#49566f;--line:#e0e5f0;--surface:#f6f8fd;--surface-soft:#f1f4fb;--surface-hover:#edf0fa;--accent:#5369a6;--accent-soft:#edf0fc;--page-link:#495e99;--page-hover:#2f4186;--page-active:#243872;--number:#586ca5;--tag-bg:#f0f3fa;--tag-text:#465980;--hero-bg:white;--hero-text:var(--ink);--hero-muted:var(--muted);--hero-link:var(--page-link);--hero-hover:var(--page-hover);--hero-control-line:var(--line);--hero-active:var(--accent);--hero-line:var(--line);--hero-glass:#ffffffea;--hero-active-wash:#eef1fa;--selection:#d9e2ff;--button-line:var(--line);--underline:#586ca566;--font-display:DM,sans-serif;--protein-background:#f6f8fd;--protein-chain-a:#586ca5;--protein-chain-b:#d191a7;--protein-ligand:#ce863e}
+html[data-theme=dark]{--bg:#101528;--paper:#171f37;--ink:#ecf0fa;--muted:#c1c9e1;--hero-bg:#101528;--hero-text:#ecf0fa;--line:#303955;--accent:#a9bef9;--page-link:#adbef1;--surface:#171f37;--surface-soft:#171f37;--number:#a9bef9}
+body,.project-shell *:not(.project-title):not(.trajectory-demo h2):not(.trajectory-demo em){font-family:DM,Arial,sans-serif}
+.project-shell .logo{display:inline-flex;align-items:center;gap:9px;letter-spacing:-.04em;font-size:1.2rem}
+.project-header{border:none;padding:2.75rem 0 1.9rem;box-shadow:none}
+.project-title,.trajectory-demo h2{font:400 clamp(2.8rem,5.1vw,4.9rem)/1.03 Instrument,serif;letter-spacing:-.022em}
+.trajectory-demo{display:grid;grid-template-columns:55% 1fr;align-items:center;gap:4%;margin:0 0 2rem;padding:2rem;background:var(--surface);border-radius:1.2rem;isolation:isolate}
+.trajectory-demo video{width:100%;aspect-ratio:1.35;object-fit:cover;background:white;border-radius:.8rem}
+.trajectory-demo h2{font-size:clamp(2rem,3.7vw,3rem)}.trajectory-demo em{color:var(--accent)}
+.trajectory-demo p{font-size:1rem;color:var(--muted)}
+.hero-visual{height:390px;margin:0}.hero-visual:before,.hero-visual:after,.external-arrow,.next-arrow{display:none}
+.hero-visual:not(:has(.ready)) .protein-mode-toggle{display:none}
+.project-shell .block,.project-academic-card{border-radius:14px;box-shadow:none}
+.project-pill,.project-header .tag{border-radius:30px}
+@media(max-width:805px){.trajectory-demo{grid-template-columns:1fr;gap:1.25rem;padding:1.25rem}.project-header{padding-top:1.3rem}.project-shell .logo{font-size:1rem}.hero-visual{height:300px}.project-shell .topbar{gap:.6rem;flex-wrap:wrap}.project-shell .header-controls{gap:.5rem}.project-shell .project-title{text-wrap:pretty}}

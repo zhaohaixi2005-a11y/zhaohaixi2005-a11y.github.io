@@ -6,13 +6,14 @@
     <title>Protein Assembly Design Algorithms | Haixi Zhao</title>
     <meta name="description" content="Algorithm development for programmable protein assembly design: task representation, compilation, and constraint-preserving diffusion sampling with RFdiffusion3." />
     <script>(function(){var theme="light";try{var saved=localStorage.getItem("haixi-theme");if(saved==="dark")theme="dark";}catch(e){}document.documentElement.dataset.theme=theme;})();</script>
-    <link rel="stylesheet" href="../styles/project.css?v=20261003k" />
+    <link rel="stylesheet" href="../styles/project.css?v=mosaic1" />
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   </head>
   <body>
     <main class="project-shell">
       <header class="topbar">
-        <div class="logo"><span class="dot"></span>Research Projects</div>
-        <div class="header-controls"><a class="backlink" href="../index.html#research">← Back to Research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg data-theme-icon="night" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button></div>
+        <a class="logo" href="../index.html"><img src="../assets/mark.svg" alt="" width="36" height="36">Haixi Zhao</a>
+        <div class="header-controls"><a class="backlink" href="../index.html#research">Back to Research</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg data-theme-icon="day" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg data-theme-icon="night" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button></div>
       </header>
 
       <section class="project-header">
@@ -58,6 +59,13 @@
         </div>
       </section>
 
+      <figure class="trajectory-demo">
+        <video playsinline muted preload="none" poster="../assets/mosaic/final.png" controls aria-label="RFD3-Mosaic C3 assembly, LHD101">
+          <source src="../assets/mosaic/mobile.mp4" media="(max-width:640px)" type="video/mp4">
+          <source src="../assets/mosaic/mosaic.mp4" type="video/mp4">
+        </video>
+        <figcaption><h2>RFD3-Mosaic <em>in motion</em></h2><p>Three pairs of interface fragments guide a C₃ assembly. The dots show noisy model coordinates, including virtual sites. The ribbons show the predicted backbone.</p><p>The animation interpolates between 49 saved steps of one LHD101 design. The colors identify the three chains as the model takes shape.</p></figcaption>
+      </figure>
       <nav class="project-toc" aria-label="Project sections">
         <a href="#question"><span>01</span> Research Question</a>
         <a href="#approach"><span>02</span> Approach</a>
@@ -104,7 +112,7 @@
             <li>The framework covers de novo oligomer generation, motif- and interface-conditioned scaffolding, and multi-interface tasks.</li>
             <li>Supported symmetries include cyclic, dihedral, polyhedral, and helical arrangements for rings, cages, and higher-order assemblies.</li>
             <li>Ongoing computational evaluation focuses on preserving geometry and symmetry while generating new scaffolds and interfaces.</li>
-            <li><a href="https://github.com/zhaohaixi2005-a11y/rfd3-mosaic" target="_blank" rel="noreferrer">Explore the RFD3-Mosaic repository →</a></li>
+            <li><a href="https://github.com/zhaohaixi2005-a11y/rfd3-mosaic" target="_blank" rel="noreferrer">Explore the RFD3-Mosaic repository</a></li>
           </ul>
         </article>
 
@@ -128,7 +136,7 @@
       </section>
 
       <nav class="project-navigation" aria-label="Continue exploring research">
-        <a class="project-nav-back" href="../index.html#research">← All Research Projects</a>
+        <a class="project-nav-back" href="../index.html#research">All Research Projects</a>
         <a class="project-next" href="ptm-capture-binders.html">
           <span class="next-label">Next Project</span>
           <strong>De Novo Design of Binders for PTM Capture</strong>

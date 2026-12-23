@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64" fill="none">
+<defs><path id="a" d="M-14.9 -4.8C-13.2 -25 0 -33 9 -23 Q15 -17 8 -4 L0 8" stroke-width="6.3" stroke-linecap="round"/></defs>
+<use href="#a" stroke="#5369aa"/><use href="#a" stroke="#e6ad61" transform="rotate(120)"/><use href="#a" stroke="#cb7894" transform="rotate(240)"/>
+<path d="M-14.9 -4.8Q-14 -15 -9 -20" stroke="#5369aa" stroke-width="6.3" stroke-linecap="round"/>
+</svg>
