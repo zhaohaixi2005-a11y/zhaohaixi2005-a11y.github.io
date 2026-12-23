@@ -5,3 +5,10 @@
 [data-motion] .again svg{transition:transform .28s ease}
 [data-motion] video{pointer-events:none;display:block}
 [data-motion] video::-webkit-media-controls{display:none!important}
+
+/* The film, poster and research thumbnail share one white-background matte. */
+[data-theme=dark] .film,
+[data-theme=dark] .movie :is(video,.filmPoster),
+[data-theme=dark] .art-0 img{mix-blend-mode:normal}
+[data-theme=dark] [data-motion] :is(video,.filmPoster),
+[data-theme=dark] .art-0 img{filter:url("#mosaic-night")}

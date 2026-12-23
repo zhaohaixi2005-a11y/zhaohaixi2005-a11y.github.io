@@ -83,7 +83,6 @@ footer{font-size:.86rem;color:var(--muted);padding-bottom:2rem}
 .model:has(.ready) .protein-mode-toggle{display:flex}
 .movie .plate{width:100%;height:clamp(315px,32vw,424px)}
 .movie video,.filmPoster{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;mix-blend-mode:multiply}
-[data-theme=dark] .movie video,[data-theme=dark] .filmPoster{filter:invert(1) hue-rotate(180deg) saturate(1.4) brightness(1.4);mix-blend-mode:screen}
 .movie .again{position:absolute;bottom:.1rem;right:.5rem}
 .movie .again span{padding-right:.42rem}.filmFallback{position:absolute;bottom:0}
 .scenes{display:grid;justify-items:start;margin-top:.9rem}

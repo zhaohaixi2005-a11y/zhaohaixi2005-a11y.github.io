@@ -12,21 +12,32 @@
     <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=5">
     <link rel="preload" href="assets/fonts/display.woff" as="font" type="font/woff" crossorigin>
     <link rel="preload" href="assets/fonts/slant.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="styles/portfolio.css?v=9">
+    <link rel="stylesheet" href="styles/portfolio.css?v=10">
     <meta property="og:title" content="Haixi Zhao · De Novo Protein Design">
     <meta property="og:description" content="Incoming PhD Student at HKUMed · De novo protein design">
     <meta property="og:image" content="https://zhaohaixi2005-a11y.github.io/assets/mosaic/final.png">
     <meta name="theme-color" content="#ffffff">
-    <script defer src="scripts/main.js?v=20261223b"></script>
+    <script defer src="scripts/main.js?v=20261223c"></script>
     <script defer src="scripts/portfolio.js?v=4"></script>
-  <link rel="stylesheet" href="styles/film.css?v=2">
+  <link rel="stylesheet" href="styles/film.css?v=3">
     <script defer src="scripts/film.js?v=2"></script>
   </head>
   <body id="home">
+  <svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <filter id="mosaic-night" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+     <feColorMatrix type="matrix" values="
+       1.19  -.25  -.13   0     .18
+       -.22  1.11  -.11   0     .194
+       -.33  -.23  1.30   0     .225
+      -1.23 -1.45 -2.60  4.91   0"/>
+    </filter>
+   </defs>
+  </svg>
   <a href="#research" class="skip">Skip to research</a>
   <header class="topbar"><div class="wrap bar">
     <a class="brand" href="#home" aria-label="Haixi Zhao homepage"><img src="assets/mark.svg?v=5" alt="" width="42" height="42"><span>Haixi Zhao</span></a>
-    <nav id="navigation" class="navlinks" aria-label="Main navigation"><a href="#research">Research</a><a href="#literature">Reading</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#competitions">Beyond the Lab</a><a href="#contact">Contact</a></nav>
+    <nav id="navigation" class="navlinks" aria-label="Main navigation"><a href="#research">Research</a><a href="#literature">Reading</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#competitions">Awards</a><a href="#beyond-the-lab">Beyond the Lab</a><a href="#contact">Contact</a></nav>
     <div class="toptools"><button class="icon theme" data-theme-toggle aria-label="Switch to dark theme"><span class="night"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.85 14.1A9 9 0 0 1 9.9 3.15 9.05 9.05 0 1 0 20.85 14.1Z"/></svg></span><span class="day"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span></button>
     
     <button id="menubtn" aria-expanded="false" aria-controls="navigation" class="icon" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
@@ -46,7 +57,7 @@
       <div class="film"><video playsinline muted preload="none" poster="assets/mosaic/final.png" aria-label="Three pairs of interfaces surrounded by noisy points resolve into a C3-symmetric protein model." aria-describedby="mosaic-caption">
         <source media="(max-width: 640px)" src="assets/mosaic/mobile.mp4" type="video/mp4">
         <source src="assets/mosaic/mosaic.mp4" type="video/mp4"></video></div>
-      <div class="chain a" aria-hidden="true">A</div><div class="chain b" aria-hidden="true">B</div><div class="chain c" aria-hidden="true">C</div>
+      <div translate="no" class="chain a" aria-hidden="true">A</div><div translate="no" class="chain b" aria-hidden="true">B</div><div translate="no" class="chain c" aria-hidden="true">C</div>
     </div>
     <figcaption id="mosaic-caption"><a href="projects/rfd3-symmetric-assemblies.html">RFD3-Mosaic</a><span class="divide"></span>C<sub>3</sub> assembly<button type="button" class="again" hidden title="Replay animation" aria-label="Replay animation"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 1.8 7.5M3 4v6h6"/></svg><span>Replay</span></button></figcaption>
     <p class="filmFallback" hidden>Video unavailable. <a href="projects/rfd3-symmetric-assemblies.html">View the Mosaic project</a></p>
@@ -260,13 +271,56 @@
       <p>I love <em>de novo</em> protein design. What draws me in is the chance to imagine a protein that doesn’t exist yet, build it, and see how it behaves in the lab.</p>
       <p>At Peking University, I’m exploring how a protein can recognize a modified lysine even when the surrounding sequence changes. At LMU Munich, I develop <a href="projects/rfd3-symmetric-assemblies.html">RFD3-Mosaic</a> to study how proteins fit together to form symmetric assemblies.</p>
       <p>I’ll join Prof. Hao Shen’s lab at <a href="https://www.med.hku.hk/en/" target="_blank" rel="noopener noreferrer">HKUMed</a> on <time datetime="2027-09-01">1 September 2027</time>.</p>
-      <p>In my free time, I enjoy travelling, listening to music and reading.</p>
      </div>
    </div></section>
-   <section class="wrap section" id="competitions">
-    <h2>Beyond <em>the lab</em></h2>
-    <a class="compete" href="projects/igem-triscale.html"><span>iGEM 2025 · HUST-China</span><div><h3>TriScale digital twin modeling</h3><p>Modeling lead · Gold Medal &amp; Best iGemers</p></div></a>
-    <a class="compete" href="projects/culsc-nox-team.html"><span>10th CULSC</span><div><h3>Directed evolution of NADH oxidase</h3><p>Team leader · Second prize</p></div></a>
+   <section class="wrap section" id="competitions" aria-labelledby="competitions-title">
+    <h2 id="competitions-title">Team <em>competitions</em></h2>
+    <a class="compete" href="projects/igem-triscale.html">
+     <div class="event"><strong>iGEM 2025 · HUST-China</strong><span>Modeling lead</span></div>
+     <div class="result">
+      <h3>TriScale digital twin modeling</h3>
+      <div class="prizes">
+        <span class="prize"><svg class="award-icon gold" aria-hidden="true" focusable="false" viewBox="0 0 32 36" width="28" height="32" fill="none" stroke-linejoin="round">
+         <defs><linearGradient id="gold-metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff1af"/><stop offset=".46" stop-color="#f5bc41"/><stop offset="1" stop-color="#c98312"/></linearGradient></defs>
+         <path fill="#5065a0" d="M4 1h8l7 11H11z"/><path fill="#a5bbef" d="M7 1h2.5l7 11H14z"/>
+         <path fill="#738bcd" d="M20 1h8l-7 11h-8z"/><path fill="#d9e3ff" d="M23 1h2.5l-7 11H16z"/>
+         <rect x="11.6" y="9.2" width="8.8" height="4.3" rx="1.4" stroke="#a66b12" stroke-width="1.5"/>
+         <circle cx="16" cy="22.5" r="12.1" fill="url(#gold-metal)" stroke="#a66b12" stroke-width="1.15"/>
+         <circle cx="16" cy="22.5" r="9.2" stroke="#a66b12" stroke-width=".95" opacity=".76"/>
+         <path d="M16 15.7l2.12 4.25 4.68.69-3.4 3.31.8 4.66-4.2-2.2-4.2 2.2.8-4.66-3.4-3.31 4.68-.69z" fill="#995902" stroke="#995902" stroke-width=".4"/>
+         <path d="M5.7 21.4A10.5 10.5 0 0 1 17 12.15" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity=".74"/>
+        </svg><span>Gold Medal</span></span>
+        <span class="prize"><svg class="award-icon cup" aria-hidden="true" focusable="false" viewBox="0 0 34 36" width="30" height="32" fill="none" stroke-linejoin="round">
+         <defs><linearGradient id="cup-metal" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#eb9f29"/><stop offset=".42" stop-color="#ffe18c"/><stop offset="1" stop-color="#df9223"/></linearGradient></defs>
+         <path d="M9.1 6H1.9C2 14.8 6.6 17.6 12 18.4M24.9 6h7.2C32 14.8 27.4 17.6 22 18.4" stroke="#be7e20" stroke-width="2.45"/>
+         <path d="M14.7 19h4.6v5c0 2.4 1.8 3.4 4.6 4.7H10.1c2.8-1.3 4.6-2.3 4.6-4.7zM7.1 3h19.8c-.3 11.8-2.8 18.8-9.9 18.8S7.4 14.8 7.1 3Z" fill="url(#cup-metal)" stroke="#a46b15" stroke-width="1.12"/>
+         <path d="M6.3 3.1h21.4" stroke="#ba7818" stroke-width="2.7" stroke-linecap="round"/><path d="M6.3 2.65h21.4" stroke="#ffdd7c" stroke-width="1.3" stroke-linecap="round"/>
+         <path d="M17 16.5c-1.6-1.3-5-3.7-5-6.1a2.76 2.76 0 0 1 5-1.7 2.76 2.76 0 0 1 5 1.7c0 2.4-3.4 4.8-5 6.1Z" fill="#ad4464"/>
+         <rect x="8.2" y="28.1" width="17.6" height="6" rx="1.5" fill="#51649a" stroke="#41547d"/><path stroke="#f4cf80" stroke-width="2.3" d="M12.7 31.2h8.6"/>
+        </svg><span>iGEMers Prize</span></span>
+      </div>
+     </div>
+     <svg aria-hidden="true" class="result-link" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+    </a>
+    <a class="compete" href="projects/culsc-nox-team.html">
+     <div class="event"><strong>10th CULSC</strong><span>Team leader</span></div>
+     <div class="result">
+      <h3>Directed evolution of NADH oxidase</h3>
+      <div class="prizes">
+        <span class="prize"><svg class="award-icon silver" aria-hidden="true" focusable="false" viewBox="0 0 32 36" width="28" height="32" fill="none" stroke-linejoin="round">
+         <defs><linearGradient id="silver-metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f7fbff"/><stop offset=".46" stop-color="#c0cee0"/><stop offset="1" stop-color="#8195b0"/></linearGradient></defs>
+         <path fill="#5065a0" d="M4 1h8l7 11H11z"/><path fill="#a5bbef" d="M7 1h2.5l7 11H14z"/>
+         <path fill="#738bcd" d="M20 1h8l-7 11h-8z"/><path fill="#d9e3ff" d="M23 1h2.5l-7 11H16z"/>
+         <rect x="11.6" y="9.2" width="8.8" height="4.3" rx="1.4" stroke="#647795" stroke-width="1.5"/>
+         <circle cx="16" cy="22.5" r="12.1" fill="url(#silver-metal)" stroke="#647795" stroke-width="1.15"/>
+         <circle cx="16" cy="22.5" r="9.2" stroke="#647795" stroke-width=".95" opacity=".76"/>
+         <path d="M16 15.7l2.12 4.25 4.68.69-3.4 3.31.8 4.66-4.2-2.2-4.2 2.2.8-4.66-3.4-3.31 4.68-.69z" fill="#506380" stroke="#506380" stroke-width=".4"/>
+         <path d="M5.7 21.4A10.5 10.5 0 0 1 17 12.15" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity=".74"/>
+        </svg><span>Second Prize</span></span>
+      </div>
+     </div>
+     <svg aria-hidden="true" class="result-link" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+    </a>
     <section id="honors" class="honors" aria-labelledby="honors-title">
      <h3 id="honors-title">Honors, scholarships <em>&amp; certifications</em></h3>
      <ul class="award-list">
@@ -277,6 +331,16 @@
       <li><span>BAIDU Technology Certification – LLM Prompt Engineer</span><span>May 2025</span></li>
      </ul>
     </section>
+   </section>
+   <section id="beyond-the-lab" aria-labelledby="beyond-title">
+    <div class="wrap section beyond-inner">
+     <div class="beyond-copy">
+      <p lang="zh-Hans" class="beyond-cn">科研之外的我</p>
+      <h2 id="beyond-title">Beyond <em>the lab</em></h2>
+      <p class="beyond-note">In my free time, I enjoy travelling, listening to music and reading.</p>
+     </div>
+     <img src="assets/beyond-the-lab.webp" width="1672" height="941" loading="lazy" decoding="async" alt="An illustration of a book and headphones beside a train window overlooking a mountain lake at sunset.">
+    </div>
    </section>
    <section id="contact"><div class="wrap contactinner">
      <div><h2>Get in <em>touch</em></h2><a class="address" href="mailto:zhaohaixi2005@gmail.com">zhaohaixi2005@gmail.com</a></div>

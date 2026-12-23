@@ -489,7 +489,7 @@
 
   function initSectionNavigation() {
     if (!("IntersectionObserver" in window)) return;
-    var sectionIds = ["research", "literature", "publications", "about", "competitions", "contact"];
+    var sectionIds = ["research", "literature", "publications", "about", "competitions", "beyond-the-lab", "contact"];
     var navigation = Array.prototype.slice.call(document.querySelectorAll('.navlinks a[href^="#"]'))
       .map(function (link) {
         var id = link.getAttribute("href").slice(1);
@@ -515,6 +515,12 @@
           closestTop = top;
         }
       });
+      // On tall screens the last two links can land at the same scroll position.
+      if (footerVisible && window.location.hash === "#beyond-the-lab") {
+        var beyond = navigation.find(function (item) { return item.section.id === "beyond-the-lab"; });
+        var headerEdge = header ? header.getBoundingClientRect().bottom : 0;
+        if (beyond && beyond.section.getBoundingClientRect().top >= headerEdge - 2) current = beyond;
+      }
       navigation.forEach(function (item) {
         var selected = item === current;
         item.link.classList.toggle("is-current", selected);
@@ -548,18 +554,20 @@
     if (footer) {
       // The last short section may never reach the band at the end of the page.
       footerObserver = new IntersectionObserver(function (entries) {
-        footerVisible = entries[0].isIntersecting && entries[0].intersectionRatio >= 0.99;
+        footerVisible = entries[0].isIntersecting && entries[0].intersectionRatio >= 0.98;
         syncCurrentSection();
-      }, { threshold: 1 });
+      }, { threshold: 0.98 });
       footerObserver.observe(footer);
     }
     window.addEventListener("resize", observeReadingBand);
     window.addEventListener("pageshow", syncCurrentSection);
+    window.addEventListener("hashchange", syncCurrentSection);
     cleanups.push(function () {
       if (sectionObserver) sectionObserver.disconnect();
       if (footerObserver) footerObserver.disconnect();
       window.removeEventListener("resize", observeReadingBand);
       window.removeEventListener("pageshow", syncCurrentSection);
+      window.removeEventListener("hashchange", syncCurrentSection);
     });
   }
 
