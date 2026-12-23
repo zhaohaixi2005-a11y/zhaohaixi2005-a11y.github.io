@@ -393,7 +393,19 @@ html:has(#hobby-book[open]){overflow:hidden}
 .postcard{aspect-ratio:2.02;background:var(--plate) url('../assets/interests.webp') center .2%/100% auto no-repeat;touch-action:pan-y pinch-zoom}
 #music-view .postcard{background-position:center 50%}
 #reading-view .postcard{background-position:center 99.8%}
+.travel-note{padding:1.25rem var(--gutter) var(--gutter)}
+.travel-note h3{display:flex;gap:.45rem;align-items:center;font:540 .9rem/1.35 DM,Arial,sans-serif;color:var(--accent);letter-spacing:0}
+.travel-note ul{display:flex;flex-wrap:wrap;align-items:baseline;gap:.24rem 1.4em;margin:.64rem 0 0;padding:0;list-style:none;font:400 clamp(1.05rem,2.23vw,1.24rem)/1.5 Georgia,serif}
+.travel-note li{position:relative}
+.travel-note li+li::before{content:"";position:absolute;top:.72em;left:-.79em;width:.17em;height:.17em;border-radius:50%;background:var(--accent)}
+@media(min-width:561px){
+ .travel-note ul{overflow:hidden}
+}
 @media(max-width:560px){
+ .travel-note ul{gap:.28rem 1.2em;font-size:1.03rem;overflow:hidden}
+ .travel-note li+li::before{left:-.69em}
+ .travel-note h3{font-size:.84rem}
+ .travel-note{padding-top:1rem}
  .beyond-entry{padding:.41rem 1rem .41rem .41rem;gap:.82rem;border-radius:.95rem}
  .beyond-entry img{aspect-ratio:1.19;width:27%}
  .beyond-cn{font-size:.7rem;letter-spacing:.15em}
@@ -404,15 +416,25 @@ html:has(#hobby-book[open]){overflow:hidden}
  #hobby-book{width:94vw}
  #hobby-book header{padding-bottom:.4rem}
 }
-@media(max-height:580px) and (min-aspect-ratio:4/3){
- #hobby-book{width:min(90vw,130vh)}
- #hobby-book header{padding-block:.55rem .1rem}
- #hobby-name{font-size:1.9rem}
- .hobby-tabs{margin-bottom:.45rem}
-}
 @media(prefers-reduced-motion:no-preference){
  #hobby-book[open],#hobby-book [role=tabpanel]:not([hidden]){animation:hobby-enter .22s ease-out}
  @keyframes hobby-enter{from{opacity:0;transform:translateY(4px)}}
+}
+/* Keep the tab controls stationary as the caption length changes. */
+#hobby-book{margin:clamp(4dvh,50dvh - min(22.3vw,12.875rem) - 8.5rem,34dvh) auto auto}
+@media(max-height:580px) and (min-aspect-ratio:4/3){
+ #hobby-book{margin:4dvh auto auto;width:min(93vw,calc(164dvh + 2rem),52rem)}
+ #hobby-book header{position:absolute;inset:0 .3rem auto auto;padding:0}
+ #hobby-name{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .hobby-tabs{justify-content:start;gap:1.7rem;margin:0 3rem 0 0;padding:0 1rem}
+ .hobby-tabs button{font-size:.91rem}
+ #travel-view{display:grid;grid-template-columns:minmax(0,1fr) 11.75rem;align-items:center}
+ .travel-note{padding:.55rem .9rem}
+ .travel-note h3{align-items:start;font-size:.8rem;gap:.25rem}
+ .travel-note svg{flex:none}
+ .travel-note ul{display:grid;gap:.18rem;font-size:.96rem;line-height:1.3}
+ .travel-note li::before{display:none}
+ #music-view,#reading-view{max-width:calc((92dvh - 44px)*2);margin-inline:auto}
 }
 @media(min-width:956px) and (max-width:1150px){.navlinks{gap:1rem;margin-inline-end:.4rem}}
 
